@@ -1,0 +1,26 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & local configuration
+.env
+
+# Browser session data (NEVER commit login cookies/profiles)
+.browser_profile/
+
+# Runtime state, extracted notes, and generated reports
+data/
+reports/
+extracted/
+*.db
+*.sqlite3
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
