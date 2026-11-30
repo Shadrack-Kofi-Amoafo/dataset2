@@ -1,0 +1,50 @@
+NOTES 7 — ETHICAL PRACTICES IN SOFTWARE DEVELOPMENT
+MULTIPLE-CHOICE QUESTIONS
+
+1. Activities supporting product quality is the definition of:
+   A. Quality assurance
+   B. Secure defaults
+   C. Updates, fixes and monitoring
+   D. Transparency
+
+2. Building privacy into early design decisions is the definition of:
+   A. Only one path
+   B. Screen brightness
+   C. Privacy by design
+   D. User testing
+
+3. Building privacy into early design decisions is the definition of:
+   A. Only one path
+   B. Screen brightness
+   C. Privacy by design
+   D. User testing
+
+4. Which term describes controlled review and release of system changes?
+   A. Human oversight
+   B. Change management
+   C. Security by design
+   D. Algorithmic bias
+
+5. Which term describes meaningful human review of important automated decisions?
+   A. Human oversight
+   B. Quality assurance
+   C. Implementation
+   D. Testing
+
+6. Initial settings providing sensible protection is the definition of:
+   A. Defect
+   B. Only marketing
+   C. No accessibility
+   D. Secure defaults
+
+7. Building safeguards into system architecture is the definition of:
+   A. Screen brightness
+   B. Consequential automated decisions
+   C. Software design
+   D. Security by design
+
+8. Privacy by design means:
+   A. Wait for complaints
+   B. Consider privacy early
+   C. Hide notices
+   D. Collect everything
