@@ -1,0 +1,128 @@
+NOTES 4 — DATA PRIVACY, RIGHTS AND RESPONSIBLE INFORMATION HANDLING
+MULTIPLE-CHOICE QUESTIONS
+
+1. Which term describes a technical or organisational measure protecting information?
+   A. Surveillance
+   B. Privacy notice
+   C. Profiling
+   D. Security safeguard
+
+2. Purpose specification defines:
+   A. Who owns the internet
+   B. Device speed
+   C. Password length
+   D. Why data is collected
+
+3. A privacy notice explains:
+   A. Source code
+   B. Relevant data practices
+   C. Other passwords
+   D. Quiz answers
+
+4. Information that identifies or can identify an individual is:
+   A. Personal data
+   B. Do not keep data longer than necessary
+   C. Public weather
+   D. Only password length
+
+5. Which term describes monitoring people or activities?
+   A. At disposal
+   B. After a breach only
+   C. Surveillance
+   D. Repair a server
+
+6. Which term describes considering privacy from the beginning of a project?
+   A. Personal data
+   B. Purpose specification
+   C. Privacy by design
+   D. Identifiability
+
+7. Which term describes an entity processing data on behalf of a controller?
+   A. Data processor
+   B. Identifiability
+   C. Purpose specification
+   D. Personal data
+
+8. Which term describes disclosing information to another person or organisation?
+   A. Data sharing
+   B. Data subject
+   C. Security safeguard
+   D. Data controller
+
+9. Access controls restrict data to:
+   A. All visitors
+   B. Social media
+   C. Authorised people
+   D. Search engines
+
+10. Ability to identify a person directly or indirectly is:
+    A. Identifiability
+    B. Repair a server
+    C. Data lifecycle
+    D. Privacy by design
+
+11. Organisation determining purposes and means of processing is:
+    A. At disposal
+    B. Re-identification
+    C. Compress images
+    D. Data controller
+
+12. Retention limitation means:
+    A. Never delete
+    B. Publish old data
+    C. Do not keep data longer than necessary
+    D. Keep backups forever
+
+13. Which term describes stages of collection, use, storage, sharing and disposal?
+    A. Privacy by design
+    B. Data lifecycle
+    C. Data breach
+    D. Access control
+
+14. Keeping personal data only as long as necessary is:
+    A. Delete accounts
+    B. Social media
+    C. Retention limitation
+    D. Identifies or can identify a person
+
+15. Which term describes linking data thought anonymous back to an individual?
+    A. Re-identification
+    B. Privacy notice
+    C. Surveillance
+    D. Profiling
+
+16. Explanation of personal-data practices is:
+    A. Privacy notice
+    B. Routine update
+    C. Whether collection and use are appropriate
+    D. After complaints
+
+17. Privacy by design begins:
+    A. At disposal
+    B. After a breach only
+    C. At the start of a project
+    D. After complaints
+
+18. Which term describes an organisation determining purposes and means of processing?
+    A. Data processor
+    B. Data controller
+    C. Data subject
+    D. Security safeguard
+
+19. Privacy differs from security because privacy also concerns:
+    A. Only password length
+    B. Only backups
+    C. Whether collection and use are appropriate
+    D. Only encryption
+
+20. Which term describes sensitive personal information receiving additional protection?
+    A. Data accuracy
+    B. Data minimisation
+    C. Retention limitation
+    D. Special personal data
+
+21. Limiting information access to authorised people is:
+    A. Only password length
+    B. Share widely
+    C. Access control
+    D. After a breach only

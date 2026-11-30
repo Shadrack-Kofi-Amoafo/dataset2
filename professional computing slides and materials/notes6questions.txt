@@ -1,0 +1,188 @@
+NOTES 6 — INTELLECTUAL PROPERTY RIGHTS IN COMPUTING
+MULTIPLE-CHOICE QUESTIONS
+
+1. CC SA requires:
+   A. Same or compatible licence for adaptations
+   B. No credit
+   C. Commercial use only
+   D. No sharing
+
+2. Which term describes unauthorised use violating an intellectual-property right?
+   A. Attribution
+   B. Licence
+   C. Creative Commons
+   D. Infringement
+
+3. Permission to use a work under stated conditions is:
+   A. Intellectual property
+   B. Adaptation
+   C. Reading
+   D. Licence
+
+4. CC BY requires:
+   A. No derivatives
+   B. Same licence
+   C. Attribution
+   D. No commercial use
+
+5. Protection for original expression such as writing, music, images and software is:
+   A. Study
+   B. Copyright
+   C. No credit
+   D. Never reusable
+
+6. Which term describes a modified or transformed version of an existing work?
+   A. NC
+   B. ND
+   C. BY
+   D. Adaptation
+
+7. Legal right that may protect a qualifying invention is:
+   A. Patent
+   B. Licence
+   C. No commercial use
+   D. Distribution of adaptations
+
+8. Creations and identifiers protected by law is:
+   A. Intellectual property
+   B. Patent
+   C. A social profile
+   D. Trade secret
+
+9. Which term describes a licensing approach preserving specified freedoms in redistributed versions?
+   A. Copyleft
+   B. SA
+   C. CC0
+   D. GNU GPL
+
+10. Which term describes a well-known software copyleft licence?
+    A. GNU GPL
+    B. Intellectual property
+    C. Copyright
+    D. Patent
+
+11. CC ND restricts:
+    A. All copying
+    B. Reading
+    C. Distribution of adaptations
+    D. Attribution
+
+12. Which term describes whether different licences can legally be used together?
+    A. SA
+    B. CC0
+    C. Copyleft
+    D. Licence compatibility
+
+13. CC NC restricts:
+    A. Credit
+    B. Commercial use
+    C. All access
+    D. Study
+
+14. CC0 is:
+    A. A patent
+    B. A trademark
+    C. A public-domain dedication tool
+    D. A privacy law
+
+15. A patent may protect:
+    A. A qualifying invention
+    B. An opinion
+    C. A private message
+    D. A social profile
+
+16. Family of standard licences for sharing creative works is:
+    A. GNU GPL
+    B. A private message
+    C. Adaptation
+    D. Creative Commons
+
+17. GNU GPL is:
+    A. A data register
+    B. A regulator
+    C. A copyleft software licence
+    D. A patent
+
+18. Which term describes a condition restricting distribution of adaptations?
+    A. ND
+    B. Trademark
+    C. Trade secret
+    D. Public domain
+
+19. Condition requiring adaptations to use the same or compatible licence is:
+    A. Not restricted by copyright in the relevant jurisdiction
+    B. Licence compatibility
+    C. No credit
+    D. SA
+
+20. Public domain means:
+    A. Owned by every user
+    B. Never reusable
+    C. Always secret
+    D. Not restricted by copyright in the relevant jurisdiction
+
+21. Which term describes a condition requiring adaptations to use the same or compatible licence?
+    A. SA
+    B. Licence
+    C. Attribution
+    D. Creative Commons
+
+22. A trademark identifies:
+    A. A password
+    B. The source of goods or services
+    C. A data subject
+    D. A security patch
+
+23. Which term describes a tool for dedicating a work to the public domain as far as legally possible?
+    A. ND
+    B. CC0
+    C. NC
+    D. BY
+
+24. Which term describes presenting another person's work or ideas as one's own?
+    A. Public domain
+    B. Plagiarism
+    C. Trade secret
+    D. Trademark
+
+25. Copyright protects:
+    A. All hardware
+    B. Every idea
+    C. All facts
+    D. Original expression
+
+26. Valuable business information protected through confidentiality is:
+    A. A privacy law
+    B. Attribution
+    C. Trade secret
+    D. A qualifying invention
+
+27. A condition requiring attribution is:
+    A. Infringement
+    B. GNU GPL
+    C. Always secret
+    D. BY
+
+28. Which term describes a licensing approach preserving specified freedoms in redistributed versions?
+    A. An opinion
+    B. Copyleft
+    C. Original expression
+    D. A privacy law
+
+29. A sign identifying the source of goods or services is:
+    A. Intellectual property
+    B. Attribution
+    C. Trade secret
+    D. Trademark
+
+30. Works not restricted by copyright in the relevant jurisdiction are:
+    A. A copyleft software licence
+    B. No derivatives
+    C. Public domain
+    D. Same licence
+
+31. Which term describes a condition restricting commercial use?
+    A. Patent
+    B. NC
+    C. Intellectual property
+    D. Copyright

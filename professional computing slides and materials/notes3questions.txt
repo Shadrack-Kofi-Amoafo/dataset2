@@ -1,0 +1,26 @@
+NOTES 3 — COMPUTER AND INTERNET CRIME
+MULTIPLE-CHOICE QUESTIONS
+
+1. Network segmentation can:
+   A. Limit movement across a network
+   B. Disable monitoring
+   C. Remove authentication
+   D. Publish records
+
+2. Incident response begins with:
+   A. Deleting logs
+   B. Preparation
+   C. Paying immediately
+   D. Public blame
+
+3. Which term describes removing the cause of an incident?
+   A. Recovery
+   B. Containment
+   C. Incident response
+   D. Eradication
+
+4. Which term describes limiting accounts to the access they need?
+   A. Identity theft
+   B. Least privilege
+   C. Unauthorised access
+   D. Denial of service
