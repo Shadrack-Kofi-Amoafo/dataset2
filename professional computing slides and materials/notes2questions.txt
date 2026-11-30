@@ -1,0 +1,127 @@
+NOTES 2 QUESTIONS
+Ethical Duties of IT Workers and Users
+
+1. Code of ethics means the opposite of professional principles guiding conduct and judgement.
+   [ ] True  [ ] False
+
+2. Punishment for raising a concern is the definition of ______.
+   A. Credential
+   B. Rewarded
+   C. A level of knowledge or skill
+   D. Retaliation
+
+3. Which term describes risk from someone with legitimate access?
+   A. Competence
+   B. Insider threat
+   C. Professionalism
+   D. Confidentiality
+
+4. Which term describes access limited to information required for duties?
+   A. Continuing professional development
+   B. Credential
+   C. Certification
+   D. Need to know
+
+5. Access limited to information required for duties is the definition of ______.
+   A. Deleting logs
+   B. Perfect ethics
+   C. Need to know
+   D. Privileged access
+   Follow-up question: Is that not privileged access?
+
+6. Continuing professional development means the opposite of ongoing learning to keep knowledge current.
+   [ ] True  [ ] False
+
+7. Elevated access to systems or sensitive information is the definition of ______.
+   A. Skipping checks
+   B. Need to know
+   C. Acceptable-use policy
+   D. Privileged access
+
+8. Conduct demonstrating competence, responsibility and respect is the definition of ______.
+
+9. Certification means formal recognition of demonstrated knowledge or skill.
+   [ ] True  [ ] False
+
+10. Retaliation means punishment for raising a concern.
+    [ ] True  [ ] False
+
+11. Knowledge and skill needed for a task is the definition of ______.
+    A. A user is popular
+    B. Unnecessary
+    C. Access review
+    D. Competence
+
+12. Which term describes information used to authenticate a user?
+    A. Least privilege
+    B. Conflict of interest
+    C. Privileged access
+    D. Credential
+
+13. Conflict of interest means the opposite of personal interests that may improperly influence judgement.
+    [ ] True  [ ] False
+
+14. Which term describes an organisation supporting standards in a profession?
+    A. Least privilege
+    B. Conflict of interest
+    C. Privileged access
+    D. Professional body
+
+15. Competence means the opposite of knowledge and skill needed for a task.
+    [ ] True  [ ] False
+
+16. Continuing development keeps skills:
+    A. Current
+    B. Unchanged
+    C. Unnecessary
+    D. Secret
+
+17. Need to know means the opposite of access limited to information required for duties.
+    [ ] True  [ ] False
+
+18. Professionalism means conduct demonstrating competence, responsibility and respect.
+    [ ] True  [ ] False
+
+19. Which term describes checking whether permissions remain necessary?
+    A. Retaliation
+    B. Need to know
+    C. Access review
+    D. Authorisation
+
+20. Professional competence includes:
+    A. Pretending expertise
+    B. Skipping checks
+    C. Knowing one's limits
+    D. Avoiding training
+
+21. Which term describes responsibility to take reasonable steps to avoid harm?
+    A. Whistleblowing
+    B. Acceptable-use policy
+    C. Code of ethics
+    D. Duty of care
+
+22. Privileged access means the opposite of elevated access to systems or sensitive information.
+    [ ] True  [ ] False
+
+23. Personal interests that may improperly influence judgement is the definition of ______.
+    A. Conflict of interest
+    B. Only for authorised work purposes
+    C. Sharing credentials
+    D. For side businesses
+
+24. Acceptable-use policy means rules describing permitted and prohibited system use.
+    [ ] True  [ ] False
+
+25. Professional principles guiding conduct and judgement is the definition of ______.
+
+26. Information used to authenticate a user is the definition of ______.
+
+27. A conflict of interest should be:
+    A. Concealed
+    B. Ignored
+    C. Rewarded
+    D. Declared and managed
+
+28. Ongoing learning to keep knowledge current is the definition of ______.
+
+29. Reporting illegal, unethical or dangerous practices is the definition of ______.

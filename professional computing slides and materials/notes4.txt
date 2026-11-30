@@ -1,0 +1,117 @@
+**Data Privacy, Rights and Responsible Information Handling**
+
+Learn how privacy can be protected throughout the collection, use, storage and sharing of information.
+
+**Learning outcomes**
+
+Here are the ideas and skills you should understand from this lesson:
+
+- Explain privacy and personal data.
+- Describe privacy risks and safeguards.
+- Apply privacy-by-design and data-minimisation thinking.
+
+**Detailed lesson reading**
+
+**What privacy means**
+
+**Privacy** concerns people’s ability to understand and influence how information about them is collected, used, stored and shared. **Personal data** is information that identifies or can reasonably be linked to an individual. Digital services may collect names, contact details, location, learning records, device identifiers and other information.
+
+**Why privacy matters**
+
+Poor data handling can lead to embarrassment, discrimination, identity theft, financial loss, unwanted profiling or loss of trust. Information gathered for one purpose should not automatically be reused for unrelated purposes. Organisations should explain their practices in clear language and provide appropriate ways for people to exercise their rights.
+
+**Privacy principles in practice**
+
+Collect only information that is necessary for a defined purpose. Keep it accurate, protect it against unauthorised access or loss, limit **retention** and share it only with an appropriate basis and safeguards. Access should be limited to people who need the information for their work.
+
+**Privacy by design**
+
+**Privacy** should be considered from the beginning of a project, not added only after complaints. Teams can reduce risk through **data minimisation**, access controls, secure defaults, **retention** limits, clear notices, testing and review. **Privacy** and security are related but not identical: security protects information, while **privacy** also concerns whether its collection and use are appropriate.
+
+**The data lifecycle and privacy risks**
+
+**Privacy** risks arise at every stage of the data lifecycle: collection, recording, storage, access, use, sharing, **retention** and disposal. A spreadsheet containing student phone numbers may be harmless when held by an authorised staff member for a clear purpose, but risky when copied to a personal device, shared in a public group or retained after the purpose has ended. Combining separate datasets can also reveal information that was not obvious from either dataset alone.
+
+**Data minimisation** means limiting collection to what is adequate, relevant and necessary for the stated purpose. **Purpose limitation** means not quietly reusing information for a new and incompatible purpose. **Retention** limits reduce the amount of information exposed if an account or device is compromised. Secure deletion should cover working copies and backups according to a documented schedule rather than relying on the belief that moving a file to a recycle bin has erased it.
+
+**Consent, transparency and privacy impact assessment**
+
+Consent can be important, but it is not a universal solution to every **privacy** question. A request for consent should be understandable, specific and freely made; people should not be misled about what will happen if they refuse. Depending on the context and applicable law, an organisation may rely on another lawful justification. The organisation must identify the correct basis rather than treating a pre-ticked box as proof that all processing is appropriate.
+
+A **privacy** impact assessment is a structured way to identify how a proposed system may affect individuals. It asks what information is collected, why it is needed, who can access it, how long it is kept, where it is transferred, what could go wrong and how risks will be reduced. The assessment should be revisited when the system, purpose, supplier or data categories change. **Privacy** notices should match actual practice, not simply describe an ideal policy.
+
+**People and personal-data terminology**
+
+A data subject is the individual to whom **personal data** relates. A data controller decides why and how **personal data** is processed. A data processor handles **personal data** on behalf of a controller and follows documented instructions and safeguards. **Personal data** identifies or can reasonably identify a person, directly or indirectly. Sensitive **personal data** needs additional protection because misuse may cause serious harm. Identifiability is the ability to identify someone. Re-identification occurs when information thought to be anonymous is linked back to a person.
+
+**Privacy operations and risk**
+
+The data lifecycle covers collection, recording, storage, access, use, disclosure, **retention** and disposal. A **privacy** notice explains an organisation’s personal-data practices. Surveillance is monitoring people or activities and needs a clear purpose and proportionate safeguards. Profiling uses automated processing to evaluate or predict aspects of a person. Further processing is a later use after original collection and must be assessed for compatibility and an appropriate legal basis. A data breach may involve unauthorised access, disclosure, loss or alteration. Access controls restrict information to authorised people; security safeguards protect it.
+
+**Consent, cookies, tracking and profiling**
+
+Websites may use cookies and similar technologies to remember settings, maintain sessions, measure use or support advertising. A cookie is a small piece of information stored by a browser for a website or service. Tracking can combine activity across pages or services to infer interests and behaviour. A **privacy** notice should explain relevant practices in understandable language. Users should be able to review available **privacy** controls, but disabling a cookie does not necessarily stop every form of tracking.
+
+Consent is a person’s permission for a particular activity. It should be informed, specific and freely given where consent is the appropriate basis. Consent is not a cure for excessive collection or unfair use, and organisations should not assume silence means agreement. Profiling uses automated processing to evaluate or predict aspects of a person, such as interests or likely behaviour. Organisations should consider accuracy, transparency, discrimination risks and whether a person can challenge consequential decisions.
+
+**Anonymisation, pseudonymisation and encryption**
+
+Anonymisation aims to remove the ability to identify a person from information, taking account of means reasonably likely to be used. It is difficult to guarantee because separate datasets can sometimes be combined to re-identify individuals. Removing names alone may not be enough if dates, locations or rare characteristics still identify someone. Pseudonymisation replaces direct identifiers with codes or substitute values; additional information is needed to reconnect the data to a person, so the data may still be **personal data**.
+
+Encryption transforms information so that it cannot readily be read without the appropriate key. It helps protect data in storage and during transmission, but it does not decide whether the organisation should have collected the information in the first place. **Access control**, key management, secure backups, **retention** limits and staff procedures are also needed. **Privacy** concerns the appropriateness of collection and use; security concerns protection against unauthorised access, alteration, loss or disclosure.
+
+**Guided worked example**
+
+Study the reasoning process below. Notice how the example moves from facts to a justified action. Then apply the same method to a different situation.
+
+**Worked example: deciding whether a learning app needs location data**
+
+**Situation:** A learning app asks every student for continuous location access, although lessons and assessments work without it.
+
+1. **Define the purpose**
+
+  Ask what specific feature needs location and whether that feature is essential to the learning service. A vague wish to collect more data is not a sufficient explanation.
+2. **Test necessity and proportionality**
+
+  Consider whether a less intrusive option, such as a student-selected campus or a one-time check, would achieve the same result.
+3. **Explain and safeguard**
+
+  Provide a clear notice, restrict access, set retention limits and assess who receives the information. Where consent is relied on, it must be meaningful and appropriate to the context.
+4. **Make the design decision**
+
+  If location is not necessary, do not collect it. If a justified feature requires it, collect the minimum needed and make the choice clear to users.
+
+**What to remember:** Privacy is not solved by adding a consent checkbox. First question whether the information should be collected at all.
+
+**Case study: apply the principles**
+
+A learning platform proposes collecting students’ exact location even though course access only requires an email address and enrolment record. The team should question whether location is necessary and avoid collecting it without a clear, justified purpose.
+
+**Study task:** Review a familiar website or app privacy notice. Identify the data it collects, why it says it needs the data, who it may share it with and one question a user should ask.
+
+**Key terms**
+
+Use these terms accurately when explaining the topic and analysing practical situations.
+
+- **privacy**
+- **personal data**
+- **data minimisation**
+- **purpose limitation**
+- **retention**
+- **privacy by design**
+- **access control**
+
+**Further reading and authoritative references**
+
+Use these sources to deepen your understanding. Where a topic concerns Ghanaian law, consult the current official legislation and regulator guidance rather than relying on a general textbook.
+
+- [++Herman T. Tavani, Ethics and Technology (Wiley companion contents)++](https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=8462&itemId=1118281721)
+- [++ACM Code of Ethics and Professional Conduct++](https://www.acm.org/code-of-ethics)
+- [++NIST Cybersecurity Framework 2.0++](https://www.nist.gov/cyberframework)
+
+**Key takeaways**
+
+- Understand the central concepts and explain them in your own words.
+- Apply the principles to realistic computing situations, not only definitions.
+- Consider the people affected, the evidence available and the responsibilities involved.
+- Consult current primary sources whenever a legal or technical requirement may have changed.

@@ -1,0 +1,117 @@
+**Digital Footprints, Online Identity and Social Networking**
+
+Use social networks thoughtfully and understand how online activity affects privacy and reputation.
+
+**Learning outcomes**
+
+Here are the ideas and skills you should understand from this lesson:
+
+- Explain digital footprints and online reputation.
+- Identify privacy and security risks on social platforms.
+- Practise responsible sharing and communication.
+
+**Detailed lesson reading**
+
+**Social networking and identity**
+
+Social networks help people communicate, learn, organise activities and build professional connections. Posts, comments, images, likes and shared information can contribute to a **digital footprint**. Content may be copied, searched, archived or viewed outside its original audience.
+
+**Privacy and security**
+
+Review audience settings, limit unnecessary personal details and be cautious with location sharing. Use strong unique passwords and multi-factor authentication where available. Be alert to **impersonation**, scams, suspicious links and requests for sensitive information.
+
+**Reputation and respectful conduct**
+
+Before posting, consider accuracy, audience, permanence and possible effects on other people. Ask permission before sharing someone else’s image or private information. Avoid harassment, **impersonation** and spreading unverified claims. Correct mistakes and report harmful behaviour through appropriate channels.
+
+**Professional use**
+
+Employers, clients, institutions and professional communities may encounter public online content. Keep professional communication respectful and accurate. Do not disclose confidential work information or assume that a private group guarantees confidentiality.
+
+**Algorithms, platform design and personal data**
+
+Social networks organise content through feeds, recommendations, search, advertising and moderation systems. These systems may use information such as follows, clicks, viewing time, location, contacts and inferred interests. A recommendation system can help users discover relevant material, but it can also repeatedly expose them to sensational or one-sided content. Users should understand that the order of posts is often selected by software rather than being a neutral view of everything published.
+
+**Privacy settings** are useful but do not guarantee confidentiality. A recipient can take a screenshot, copy a message or share a post outside its intended audience. Platforms may also retain information under their own policies and legal obligations. Avoid sharing passwords, one-time codes, identity documents or sensitive location details through direct messages, and verify requests using a separate trusted channel.
+
+**Cyberbullying, safety and professional boundaries**
+
+Cyberbullying and online harassment can involve repeated insults, threats, **impersonation**, unwanted contact, coordinated humiliation or sharing private material without permission. Preserve relevant evidence, use platform reporting tools and seek help from trusted people or appropriate authorities when there is a credible threat. Do not retaliate by publishing another person’s private details; doing so can escalate harm and create further risk.
+
+**Professional identity** requires care because public posts may be viewed by classmates, employers, clients and colleagues. Separate personal and work accounts where appropriate, follow workplace confidentiality rules and avoid presenting personal opinions as official organisational statements. Before posting, consider whether the content is accurate, respectful, necessary and suitable for the intended audience.
+
+**Digital identity, footprint and reputation**
+
+Digital identity is the online representation of a person, including profiles, accounts and activity. A **digital footprint** is the trace of information and activity left online. **Online reputation** is how a person is perceived based on available online information. Reputation risk is the possibility that content damages trust or public perception. Content may be copied, captured or redistributed, so deleting it later cannot guarantee every copy disappears.
+
+**Account safety and responsible participation**
+
+Audience control determines who can see a post or interact with an account. **Privacy settings** are useful but do not guarantee confidentiality or prevent every screenshot. **Consent** is permission for a particular action and should not be assumed from silence. Location sharing discloses geographic information and can reveal routines. **Impersonation** is pretending to be another person or organisation. A scam is a deceptive scheme to obtain money, information or access. Account security includes unique passwords and multi-factor authentication.
+
+**Algorithms, echo chambers and information manipulation**
+
+Social-network algorithms select, rank or recommend content using signals such as follows, clicks, viewing time, searches and inferred interests. Personalised feeds can help people discover relevant material, but repeated exposure to similar views may create an echo chamber. An echo chamber is an environment where people mainly encounter opinions that reinforce existing beliefs. Recommendation systems may also reward sensational content because it attracts attention. Users should seek credible sources, compare viewpoints and distinguish popularity from accuracy.
+
+Manipulation can include fake accounts, coordinated sharing, deceptive advertising, **impersonation** and emotionally charged false claims. Misinformation is false or inaccurate information shared without necessarily intending to deceive; disinformation is deliberately spread to mislead; malinformation uses genuine information in a harmful way. Check the original source, date, evidence and context before sharing. Do not treat a large number of likes or reposts as proof that a claim is true.
+
+**Privacy, consent, location and lasting digital records**
+
+A **digital footprint** includes information a person actively posts and information generated through use of services, such as comments, reactions, account activity and location data. Some traces are visible to the public; others may be retained by a service or shared with selected partners. A private group does not guarantee confidentiality because members can copy or capture content. Review audience controls and **privacy settings** regularly, but do not post anything on the assumption that it can never be shared.
+
+**Consent** is permission for a particular action and should not be assumed. Location sharing can reveal a person’s home, workplace, travel patterns or when a property is empty. Oversharing means disclosing more personal information than is appropriate or safe. **Impersonation** is pretending to be another person or organisation; scams use deception to obtain money, information or access. Protect accounts with unique passwords, multi-factor authentication and caution around unexpected links or requests for verification codes.
+
+**Guided worked example**
+
+Study the reasoning process below. Notice how the example moves from facts to a justified action. Then apply the same method to a different situation.
+
+**Worked example: checking a viral social-media claim**
+
+**Situation:** A post claims that a named university has lost all student records. It is widely shared and includes a screenshot with no source or date.
+
+1. **Pause before sharing**
+
+  High engagement is not evidence. Sharing first and checking later can spread fear and expose people to scams.
+2. **Trace the original claim**
+
+  Look for the original publisher, date, context and supporting evidence. Check official university channels and credible independent reporting.
+3. **Classify carefully**
+
+  If the claim is inaccurate but shared without intent to deceive, it may be misinformation. If someone knowingly spreads it to mislead, it may be disinformation. Do not guess intent without evidence.
+4. **Respond responsibly**
+
+  Do not repost the screenshot as fact. If appropriate, share a correction with a reliable source and report impersonation or fraudulent links through the platform.
+
+**What to remember:** Check source, evidence, date and context. Misinformation and disinformation describe different things, especially the intent behind sharing.
+
+**Case study: apply the principles**
+
+A student posts a photograph of classmates during a private event without asking them. The student should consider consent, remove the image if requested and avoid sharing private details.
+
+**Study task:** Review your own public social profile from the perspective of a future employer. Identify three things that support a positive digital footprint and three privacy or reputation risks to address.
+
+**Key terms**
+
+Use these terms accurately when explaining the topic and analysing practical situations.
+
+- **social networking**
+- **digital footprint**
+- **online reputation**
+- **privacy settings**
+- **impersonation**
+- **consent**
+- **professional identity**
+
+**Further reading and authoritative references**
+
+Use these sources to deepen your understanding. Where a topic concerns Ghanaian law, consult the current official legislation and regulator guidance rather than relying on a general textbook.
+
+- [++George W. Reynolds, Ethics in Information Technology (5th ed., Cengage)++](https://books.google.com/books?id=v6wIzgEACAAJ)
+- [++Herman T. Tavani, Ethics and Technology (Wiley companion contents)++](https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=8462&itemId=1118281721)
+- [++ACM Code of Ethics and Professional Conduct++](https://www.acm.org/code-of-ethics)
+
+**Key takeaways**
+
+- Understand the central concepts and explain them in your own words.
+- Apply the principles to realistic computing situations, not only definitions.
+- Consider the people affected, the evidence available and the responsibilities involved.
+- Consult current primary sources whenever a legal or technical requirement may have changed.
