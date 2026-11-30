@@ -1,0 +1,126 @@
+**Intellectual Property Rights in Computing**
+
+Understand ownership of creative work and how copyright, open licences and copyleft affect reuse.
+
+**Learning outcomes**
+
+Here are the ideas and skills you should understand from this lesson:
+
+- Explain copyright and intellectual property.
+- Distinguish public domain, permissions and licences.
+- Interpret Creative Commons BY, NC, ND and SA conditions and copyleft.
+
+**Detailed lesson reading**
+
+**Intellectual property and copyright**
+
+**Intellectual property** refers to creations and certain forms of knowledge or identifiers protected **by** law. **Copyright** generally protects original expression such as writing, photographs, music, films, artwork and software. It does not mean that every idea or fact is owned in the same way. Users should check the applicable rules and **licence** before copying or distributing a work.
+
+**Public domain and permission**
+
+A work in the **public domain** is not restricted **by** **copyright** in the relevant jurisdiction, although other rights or conditions may still matter. A work being available online does not mean it is free to reuse. When a work is protected, reuse may require permission, a valid **licence** or a legal exception. Keep records of the source and terms.
+
+**Creative Commons licences**
+
+**Creative Commons** provides standard licences that communicate permissions and conditions. **BY** requires **attribution**. **NC** restricts commercial use. **ND** does not allow distribution of adapted material. **SA** requires adaptations to be shared under the same **licence**. These elements combine into the standard licences: **BY**, **BY**-**SA**, **BY**-**ND**, **BY**-**NC**, **BY**-**NC**-**SA** and **BY**-**NC**-**ND**.
+
+**CC0 and copyleft**
+
+**CC0** is a public-domain dedication tool intended to waive rights as far as legally possible. **Copyleft** uses **copyright** licensing to permit use, modification and redistribution while requiring specified freedoms to remain available under the same or compatible terms. The GNU General Public License (GPL) is a well-known software **copyleft** **licence**.
+
+**Responsible reuse**
+
+Before using an image, article, video, dataset or software package, identify its creator, **licence**, permitted uses, **attribution** requirements and any restrictions on commercial use or adaptations. **Attribution** alone does not automatically grant permission for every kind of reuse.
+
+**Other forms of intellectual property and software licensing**
+
+**Copyright** is only one part of **intellectual property**. Trademarks help distinguish the goods or services of one organisation from another. Patents may protect qualifying inventions for a limited period where statutory requirements are met. Trade secrets protect confidential business information when reasonable steps are taken to keep it secret. These rights have different purposes and rules; a logo, a source-code file and a technical invention should not automatically be analysed under the same legal category.
+
+Software licences define permissions and obligations for using, copying, modifying and distributing software. Proprietary licences may restrict access to source code or limit installation and redistribution. Open-source licences permit specified uses and access to source code, but they still have conditions. Some licences are permissive, while **copyleft** licences such as the **GNU GPL** require distributed derivative works to preserve specified freedoms. Read the exact **licence** and version before incorporating a dependency into a project.
+
+**Attribution, fair dealing and responsible course materials**
+
+**Attribution** identifies the creator and source, but **attribution** alone does not make an otherwise unauthorised use lawful. A lecturer preparing course materials should check the **licence**, permission, applicable exceptions and whether the proposed use is commercial or public distribution. The rules and scope of exceptions differ **by** jurisdiction, so a user should not assume that a practice permitted in one country is automatically permitted in Ghana.
+
+Keep a record of the creator, title, source URL, **licence** version, date accessed and any changes made. For software, also retain **licence** files and notices required **by** dependencies. For images and media, avoid removing watermarks or creator information. If the **licence** is unclear, choose a clearly licensed alternative or request permission before publishing.
+
+**Creative Commons conditions in practice**
+
+**BY** requires credit to the creator. **NC** limits use to non-commercial purposes. **ND** does not permit sharing adapted material. **SA** requires adaptations to be distributed under the same or a compatible **licence**. These conditions combine into licences such as CC **BY**, CC **BY**-**SA**, CC **BY**-**ND**, CC **BY**-**NC**, CC **BY**-**NC**-**SA** and CC **BY**-**NC**-**ND**. **CC0** is a public-domain dedication tool intended to waive **copyright** and related rights as far as legally possible. Check the exact **licence** version and jurisdiction.
+
+**Copyright, patents and software reuse**
+
+A patent may protect a qualifying invention when legal requirements are met; it does not automatically protect every idea. **Copyright** protects original expression such as software code, photographs, music and writing. A public-domain work is not restricted **by** **copyright** in the relevant jurisdiction, though other rights may apply. Open-source software still has **licence** conditions. **Copyleft** licences require specified freedoms to remain available when covered software is distributed. **Attribution** identifies a creator but does not replace permission or a **licence**.
+
+**Ownership, plagiarism, piracy and legal exceptions**
+
+Ownership of a work and permission to use it are separate questions. **Copyright** may belong to an individual creator, an employer or another rights holder depending on the law and the circumstances in which the work was created. A student who copies another person’s work and presents it as their own may commit plagiarism even where the copied material is not protected **by** **copyright**. Software piracy includes unauthorised copying, distribution or use of software. It can expose users and organisations to legal, security and support risks.
+
+Fair use and fair dealing are legal doctrines or exceptions that may permit limited uses in defined circumstances. Their names and scope differ across jurisdictions. A use that is permitted under one country’s law may not be permitted in another. Before relying on an exception, consider the applicable law, purpose, amount used, nature of the work and effect on the rights holder where those factors are relevant. Do not assume that educational use automatically makes every copy lawful.
+
+**Trademarks, trade secrets and licence compatibility**
+
+A trademark identifies and distinguishes the goods or services of a business. It may include a name, logo, symbol or other distinctive sign. A trade secret is valuable confidential business information that is protected **by** keeping it secret and taking reasonable steps to prevent unauthorised disclosure. A patent may protect a qualifying invention if legal requirements such as novelty and other statutory conditions are met. These rights protect different interests and should not be confused with **copyright**.
+
+Open-source software is software made available under a **licence** that grants specified rights to use, study, modify and share it. Permissive licences generally impose fewer conditions on redistribution than **copyleft** licences. **Copyleft** licences require specified freedoms and **licence** conditions to be preserved when covered software is distributed. When combining software components, check whether their licences are compatible and retain required **copyright** notices, **licence** texts and **attribution**.
+
+**Guided worked example**
+
+Study the reasoning process below. Notice how the example moves from facts to a justified action. Then apply the same method to a different situation.
+
+**Worked example: reusing an image in paid course materials**
+
+**Situation:** A lecturer finds an attractive image through a search engine and wants to place it in a course that students pay to access.
+
+1. **Find the original source**
+
+  Identify the creator or rights holder and the page where the work was first published. A search result or download button does not establish permission.
+2. **Read the exact licence**
+
+  Check whether commercial use is permitted, whether adaptations are allowed, what attribution is required and whether ShareAlike conditions apply.
+3. **Check the planned use**
+
+  A paid course may be a commercial context depending on the facts and licence. If the licence excludes commercial use, obtain permission or choose another resource.
+4. **Record compliance**
+
+  Keep the source URL, creator name, licence version, access date and required attribution. If no suitable permission exists, do not use the image.
+
+**What to remember:** Attribution and permission are different. Giving credit does not automatically authorise copying, adaptation or commercial use.
+
+**Case study: apply the principles**
+
+A lecturer wants to place an online photograph in paid course material. Before using it, check who owns it and whether the licence permits commercial reuse and any required adaptations.
+
+**Study task:** Find one Creative Commons-licensed image and record its creator, source, exact licence, attribution wording and whether commercial reuse or adaptation is allowed.
+
+**Key terms**
+
+Use these terms accurately when explaining the topic and analysing practical situations.
+
+- **intellectual property**
+- **copyright**
+- **public domain**
+- **licence**
+- **attribution**
+- **Creative Commons**
+- **BY**
+- **NC**
+- **ND**
+- **SA**
+- **CC0**
+- **copyleft**
+- **GNU GPL**
+
+**Further reading and authoritative references**
+
+Use these sources to deepen your understanding. Where a topic concerns Ghanaian law, consult the current official legislation and regulator guidance rather than relying on a general textbook.
+
+- [++Herman T. Tavani, Ethics and Technology (Wiley companion contents)++](https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=8462&itemId=1118281721)
+- [++Creative Commons licence explanations++](https://creativecommons.org/cc-licenses/)
+
+**Key takeaways**
+
+- Understand the central concepts and explain them in your own words.
+- Apply the principles to realistic computing situations, not only definitions.
+- Consider the people affected, the evidence available and the responsibilities involved.
+- Consult current primary sources whenever a legal or technical requirement may have changed.

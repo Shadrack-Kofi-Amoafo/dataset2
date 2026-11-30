@@ -1,0 +1,133 @@
+**The Foundations of Computer Ethics**
+
+Understand why technical ability must be guided by sound judgement, fairness and responsibility.
+
+**Learning outcomes**
+
+Here are the ideas and skills you should understand from this lesson:
+
+- Explain the difference between ethics, morals, values, integrity and law.
+- Identify the people affected by an IT decision and the duties owed to them.
+- Use a clear decision-making process to handle ethical situations in Ghana.
+
+**Detailed lesson reading**
+
+**What ethics means**
+
+**Ethics** is the reasoned study of what people ought to do. In computing, ethical decisions affect privacy, safety, fairness, access to services, employment and trust. A technical action can be possible without being responsible. An administrator at a Ghanaian college, for example, may technically be able to open a learner’s private academic record, but should do so only for an authorised work purpose and with safeguards recorded.
+
+**Morals, ethics, values and law**
+
+Morals are personal or community beliefs about right and wrong. **Values** are priorities such as honesty, fairness, privacy, loyalty and respect. **Ethics** evaluates conduct through reasons and principles. **Law** consists of rules recognised and enforced by a legal system. **Law** and **ethics** overlap, but are not identical: an action may be legal yet unfair, or morally motivated yet unlawful. Always identify the jurisdiction before making a legal claim.
+
+**Integrity, trust and responsibility**
+
+**Integrity** means consistency between stated principles and actual behaviour, including when no one is watching. In IT, it includes reporting errors honestly, protecting confidential information, declaring conflicts of interest and admitting the limits of one’s knowledge. Trust is damaged when organisations hide breaches, exaggerate system capabilities or use personal data in unexpected ways.
+
+**Business ethics and the workplace**
+
+**Business ethics** concerns decisions made by organisations and workers. **Corporate social responsibility** considers effects on employees, customers, suppliers, communities and the environment, not only short-term profit. An ethical workplace has clear standards, leaders who model them, training, fair procedures and safe reporting channels. People who raise concerns in good faith should not be punished for doing so.
+
+**A practical decision process**
+
+Describe the problem without assuming the answer. Separate verified facts from assumptions. Identify stakeholders, duties, rights, policies and applicable **law**. Generate realistic alternatives. Evaluate benefits, harms, fairness, privacy, safety and long-term consequences. Choose and document a defensible option, implement it, then review the outcome.
+
+**Stakeholders and competing duties**
+
+Stakeholders include users, customers, workers, owners, suppliers, regulators, students, parents and people indirectly affected. Their interests may conflict. An employer may want extensive monitoring while workers expect privacy. Ethical analysis makes the conflict explicit, considers proportionality and seeks a solution that respects legitimate interests.
+
+**Ethics in information technology**
+
+Information can be copied instantly, automated decisions can affect many people, and systems can operate invisibly. Ethical practice therefore requires technical competence together with judgement, transparency, **accountability** and respect. Privilege, meaning the technical ability to access a system or data, never automatically equals permission.
+
+**Ethical theories and how to use them**
+
+Consequentialist reasoning evaluates an action by considering its likely outcomes. A decision that produces substantial benefit while reducing avoidable harm may be preferable, but the analysis must include people who are not present in the room and harms that may occur later. A utilitarian approach asks whether overall well-being is increased; it should not be used carelessly to dismiss the rights of a smaller group.
+
+Duty-based reasoning focuses on obligations and principles, such as honesty, respect for persons, keeping promises and avoiding deception. Rights-based reasoning asks whether a decision respects legitimate claims such as privacy, autonomy and fair treatment. Virtue **ethics** considers the character traits a good professional should demonstrate, including honesty, courage, fairness, patience and practical wisdom. These approaches are not competing checklists with one automatic answer. Used together, they expose different dimensions of a difficult decision.
+
+**Critical thinking, evidence and ethical justification**
+
+An ethical argument should begin with a clear description of the problem and reliable evidence. Separate what is known from what is assumed, identify missing information and check whether the evidence is current and relevant. For example, a report that a student account accessed a record does not by itself prove misconduct: the access may have been authorised, mistaken or malicious. Logs, access policies, the user’s role and the purpose of the activity need to be examined.
+
+A defensible decision explains which principles apply, who may be affected, what alternatives were considered and why the selected action is proportionate. It should also identify uncertainty and provide a way to review the result. This makes ethical reasoning transparent and helps organisations learn from mistakes rather than relying on personal opinion or seniority.
+
+**How ethical reasoning is classified**
+
+Descriptive **ethics** studies what people actually do and what beliefs they hold. Normative **ethics** asks how people ought to behave and which principles should guide a decision. Meta-**ethics** examines the meaning and status of ideas such as right, wrong, duty and value. Describing common behaviour does not prove that it is right. An ethical decision process describes the problem, establishes facts, identifies stakeholders and duties, compares options, decides, documents and reviews.
+
+**Accountability, transparency and proportionality**
+
+**Accountability** means being answerable for decisions and actions. Transparency means being open about relevant decisions, rules and practices. An audit trail is a reliable record of actions, changes and approvals that can later be examined. Proportionality means matching a response to the seriousness, likelihood and context of an issue. A minor first-time mistake may call for correction and training, while deliberate alteration of examination results requires formal investigation and stronger action.
+
+**Ethical theories: utilitarianism, duty and virtue**
+
+Utilitarianism is a form of consequentialist thinking. It evaluates choices by considering their overall effects on wellbeing and harm. For example, a college might consider whether introducing automated attendance monitoring improves safety enough to justify the privacy impact. A proper assessment must consider all affected groups, unequal effects and possible long-term consequences. A benefit to a large group does not automatically justify serious unfairness to a smaller group.
+
+Deontological or duty-based **ethics** focuses on obligations and principles, such as honesty, keeping promises, respecting people and not using others merely as tools. A professional may have a duty to protect confidential records even when disclosing them would be convenient. Virtue **ethics** asks what a person with good professional character would do. Honesty, fairness, courage, care, humility and practical wisdom are examples of relevant virtues. These approaches can be used together: examine consequences, duties and the character demonstrated by the decision.
+
+**Meta-ethics, descriptive ethics and normative ethics**
+
+Descriptive **ethics** studies what people or groups actually believe and do. It is concerned with observation and explanation, not deciding whether a practice is morally right. Normative **ethics** examines standards for how people ought to behave. Meta-**ethics** examines what moral language and claims mean, and questions such as what people mean by right, wrong, duty or value. Do not confuse a description of common behaviour with a justification of that behaviour. A practice does not become ethical simply because it is widespread.
+
+When writing an ethical analysis, state the facts, identify assumptions, explain the relevant duties and **values**, compare alternatives and justify the chosen response. An audit trail records important actions, decisions and approvals. It supports **accountability** because a reviewer can understand what happened, who was responsible and why a decision was made.
+
+**Guided worked example**
+
+Study the reasoning process below. Notice how the example moves from facts to a justified action. Then apply the same method to a different situation.
+
+**Worked example: pressure to alter a student record**
+
+**Situation:** A senior employee asks an IT administrator to change a student result. The request is informal and the student is related to the employee.
+
+1. **Establish the facts**
+
+  Confirm what change is requested, who made the request, whether there is an authorised correction record and what evidence supports it. Do not assume the request is valid because of the requester’s position.
+2. **Identify stakeholders and duties**
+
+  The student, other students, lecturers, the institution, examination administrators and the public may be affected. Relevant duties include honesty, fairness, confidentiality, record accuracy and following approved procedures.
+3. **Compare options**
+
+  Changing the result informally creates unfairness and damages record integrity. Ignoring the request without documenting it may allow pressure to continue. The responsible option is to refuse the unauthorised change, preserve the request and refer it through the formal results-review process.
+4. **Justify and review**
+
+  Document the facts and decision, use an independent authorised reviewer and retain an audit trail. Review whether access controls or approval procedures need improvement.
+
+**What to remember:** An ethical decision is not merely a personal opinion. It is a reasoned, documented choice that considers evidence, duties, affected people and consequences.
+
+**Case study: apply the principles**
+
+A college manager asks an administrator to change a student’s examination result because the student is related to a senior official. Protect record integrity, identify everyone affected, document the request and follow an auditable process. Do not make an exception based on a personal relationship.
+
+**Study task:** Write approximately 200–300 words identifying the facts and stakeholders in the case, explaining the risks and justifying a responsible response.
+
+**Key terms**
+
+Use these terms accurately when explaining the topic and analysing practical situations.
+
+- **ethics**
+- **morality**
+- **values**
+- **integrity**
+- **law**
+- **business ethics**
+- **corporate social responsibility**
+- **stakeholder**
+- **accountability**
+- **privilege vs permission**
+
+**Further reading and authoritative references**
+
+Use these sources to deepen your understanding. Where a topic concerns Ghanaian law, consult the current official legislation and regulator guidance rather than relying on a general textbook.
+
+- [++George W. Reynolds, Ethics in Information Technology (5th ed., Cengage)++](https://books.google.com/books?id=v6wIzgEACAAJ)
+- [++Herman T. Tavani, Ethics and Technology (Wiley companion contents)++](https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=8462&itemId=1118281721)
+- [++ACM Code of Ethics and Professional Conduct++](https://www.acm.org/code-of-ethics)
+
+**Key takeaways**
+
+- Understand the central concepts and explain them in your own words.
+- Apply the principles to realistic computing situations, not only definitions.
+- Consider the people affected, the evidence available and the responsibilities involved.
+- Consult current primary sources whenever a legal or technical requirement may have changed
+-

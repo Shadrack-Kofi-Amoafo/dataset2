@@ -1,0 +1,117 @@
+**Freedom of Expression in the Digital Age**
+
+Consider how open expression can be supported while reducing harm and respecting other people.
+
+**Learning outcomes**
+
+Here are the ideas and skills you should understand from this lesson:
+
+- Explain freedom of expression in digital spaces.
+- Distinguish opinion, criticism, misinformation and harmful conduct.
+- Evaluate moderation decisions and responsible sharing.
+
+**Detailed lesson reading**
+
+**Expression in digital spaces**
+
+Digital platforms make it easy to publish opinions, news, criticism, images and creative work to large audiences. **Freedom of expression** supports discussion, learning, accountability and participation. It does not remove the responsibility to consider the rights, safety and dignity of other people.
+
+**Balancing competing interests**
+
+Online expression can raise difficult questions when speech involves threats, **harassment**, private information, defamation, incitement or misleading claims. Context matters. A fair response considers the content, likely harm, applicable rules, the rights of affected people and whether a less restrictive response is available.
+
+**Moderation and misinformation**
+
+Platforms and communities use rules to manage content. Good **moderation** should be understandable, consistent, proportionate and open to review. Before sharing a dramatic claim, check its source, date, context and confirmation from reliable sources. Do not amplify rumours simply because they provoke a strong reaction.
+
+**Responsible participation**
+
+Disagree with ideas without targeting people. Avoid publishing private information, threats or abusive material. Correct errors when you discover them and use reporting or **appeal** processes responsibly. In educational communities, respectful discussion helps people participate without fear of **harassment**.
+
+**Rights, limits and the public interest**
+
+**Freedom of expression** protects the ability to seek, receive and communicate ideas, criticism and information. It supports academic debate, journalism, civic participation and the ability to question institutions. Digital platforms can widen participation, but they also allow messages to spread rapidly and persist beyond their original context. A responsible discussion distinguishes criticism of an idea or public decision from targeted abuse, threats or disclosure of another person’s private information.
+
+Expression may be subject to lawful restrictions in particular circumstances, but restrictions should not be assumed merely because a statement is unpopular or uncomfortable. Assessment requires attention to the relevant jurisdiction, the exact content, context, purpose, audience, foreseeable harm and applicable law or platform rules. Students should not treat a platform’s community guidelines as identical to national law, nor assume that every **moderation** decision is automatically fair.
+
+**Misinformation, disinformation and content moderation**
+
+**Misinformation** is false or inaccurate information shared without necessarily intending to deceive. Disinformation is deliberately created or shared to mislead. Malinformation uses genuine information in a harmful context, such as exposing private details to intimidate someone. These distinctions help explain why fact-checking alone may not address **harassment** or privacy violations.
+
+A sound **moderation** process publishes clear rules, applies them consistently, considers context, explains important decisions and provides an **appeal** route where practical. Responses should be proportionate: a reminder or correction may be enough for a minor mistake, while a credible threat may require urgent escalation. Before sharing a claim, check the original source, date, supporting evidence and independent confirmation. Screenshots can omit context, and a high number of shares does not establish truth.
+
+**Defamation, harassment and information quality**
+
+Defamation generally concerns a false statement communicated to another person that harms someone’s reputation, subject to applicable legal rules and defences. It differs from respectful opinion or fair criticism. **Harassment** involves conduct that intimidates, targets or seriously distresses another person. **Misinformation** is false or inaccurate information shared without necessarily intending to deceive; disinformation is deliberately created or shared to mislead. Malinformation uses genuine information in a harmful way, such as exposing private details to intimidate someone.
+
+**Moderation and responsible remedies**
+
+Content **moderation** is the process of applying published rules to user-generated content. A **moderation** decision considers context, evidence, likely harm and affected people’s rights. A proportionate response may include correction, warning, removal, temporary restriction or escalation. Transparency means explaining important rules and decisions; an **appeal** process gives users a way to request review. **Freedom of expression** supports discussion and criticism, but does not make threats, targeted **harassment** or every disclosure of private information acceptable.
+
+**Censorship, hate speech, cyberbullying and defamation**
+
+Censorship is the restriction or suppression of expression. It may be imposed by governments, organisations, platforms or other authorities, and it raises questions about who makes the decision, under what authority and with what safeguards. Hate speech targets people based on characteristics such as identity or group membership; the legal treatment of particular speech varies by jurisdiction and context. Cyberbullying uses digital communication to intimidate, humiliate or repeatedly target someone. Threats and **harassment** should be treated seriously and handled through appropriate reporting channels.
+
+Defamation generally concerns a false statement communicated to another person that harms someone’s reputation, subject to the relevant law, context and defences. It is not the same as a respectful opinion, a clearly identified allegation or fair criticism. Students should avoid presenting legal conclusions without checking the applicable jurisdiction. Preserve evidence of serious online abuse, avoid retaliatory publication of private information and seek appropriate support.
+
+**Appeals, review and intellectual freedom**
+
+Intellectual freedom is the ability to explore, discuss and question ideas. A learning or discussion platform should not remove content simply because it is unpopular or challenges authority. At the same time, it can set fair rules against threats, targeted **harassment**, unlawful disclosure and other harmful conduct. Rules should be published before they are enforced and applied consistently.
+
+A **moderation** **appeal** allows a user to ask for a decision to be reviewed. A sound review considers the original content, context, rule relied on, evidence, likely harm and whether the response was proportionate. Possible responses include leaving content available, adding context, requesting a correction, issuing a warning, restricting distribution or removing content. The least restrictive response that adequately addresses the risk is often preferable.
+
+**Guided worked example**
+
+Study the reasoning process below. Notice how the example moves from facts to a justified action. Then apply the same method to a different situation.
+
+**Worked example: moderating a heated class discussion**
+
+**Situation:** A learner criticises a college policy. Another learner responds with personal insults and publishes the critic’s private phone number.
+
+1. **Separate the content**
+
+  Policy criticism is not automatically harmful. Personal insults may breach community rules, while publishing private contact details creates a distinct privacy and safety concern.
+2. **Apply a clear rule**
+
+  Identify the published moderation rule and the specific content that may breach it. Avoid removing criticism simply because it is uncomfortable.
+3. **Choose a proportionate action**
+
+  Remove or restrict the exposed personal information promptly, address targeted abuse under the rules and preserve relevant evidence. Keep lawful, respectful criticism available where possible.
+4. **Provide review**
+
+  Explain the decision and offer an appeal route. Apply the same standards to comparable cases, regardless of the person’s status or viewpoint.
+
+**What to remember:** Good moderation distinguishes criticism from abuse, identifies the actual harm and uses a consistent, proportionate and reviewable response.
+
+**Case study: apply the principles**
+
+A student shares an unverified message claiming that a college has cancelled all examinations. Before forwarding it, check official college channels and avoid presenting the rumour as fact.
+
+**Study task:** Write a short moderation guideline for a class discussion group. Explain how it should handle disagreement, harassment, private information and unverified claims.
+
+**Key terms**
+
+Use these terms accurately when explaining the topic and analysing practical situations.
+
+- **freedom of expression**
+- **moderation**
+- **misinformation**
+- **harassment**
+- **proportionality**
+- **appeal**
+- **digital citizenship**
+
+**Further reading and authoritative references**
+
+Use these sources to deepen your understanding. Where a topic concerns Ghanaian law, consult the current official legislation and regulator guidance rather than relying on a general textbook.
+
+- [++George W. Reynolds, Ethics in Information Technology (5th ed., Cengage)++](https://books.google.com/books?id=v6wIzgEACAAJ)
+- [++Herman T. Tavani, Ethics and Technology (Wiley companion contents)++](https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=8462&itemId=1118281721)
+- [++ACM Code of Ethics and Professional Conduct++](https://www.acm.org/code-of-ethics)
+
+**Key takeaways**
+
+- Understand the central concepts and explain them in your own words.
+- Apply the principles to realistic computing situations, not only definitions.
+- Consider the people affected, the evidence available and the responsibilities involved.
+- Consult current primary sources whenever a legal or technical requirement may have changed.

@@ -1,0 +1,118 @@
+**Computer and Internet Crime: Types, Risks and Prevention**
+
+Recognise common forms of computer-enabled crime and learn practical prevention and response.
+
+**Learning outcomes**
+
+Here are the ideas and skills you should understand from this lesson:
+
+- Identify common computer and internet crimes.
+- Explain phishing, malware, identity theft and unauthorised access.
+- Describe basic prevention and incident-response steps.
+
+**Detailed lesson reading**
+
+**Understanding computer crime**
+
+Computer and internet crime involves using digital devices, networks or information systems to commit unlawful acts, or targeting those systems themselves. Examples include **unauthorised access**, online fraud, **identity theft**, **phishing**, **malware** distribution, data theft and service disruption. The same incident may affect individuals, businesses, schools and public services.
+
+**Phishing and social engineering**
+
+**Phishing** uses deceptive messages, websites or calls to persuade people to reveal credentials, send money or install malicious software. **Social engineering** exploits trust, urgency, fear or curiosity. Check the sender and destination carefully, avoid unexpected attachments, and verify payment or account requests through a separate trusted channel.
+
+**Malware and unauthorised access**
+
+**Malware** includes software designed to damage, disrupt, spy on or gain unauthorised control of a device. It may arrive through unsafe downloads, attachments, removable media or compromised websites. **Unauthorised access** includes using another person’s credentials, bypassing controls or entering systems without permission.
+
+**Prevention and response**
+
+Use unique strong passwords and **multi-factor authentication** where available. Keep software updated, maintain tested backups, limit privileges and train users to recognise suspicious activity. If an incident occurs, report it promptly, contain the exposure using approved procedures, preserve evidence and logs, recover safely and review what should change.
+
+**Common categories of cybercrime and their effects**
+
+Cybercrime includes offences in which computers or networks are the target, the instrument, or the environment in which the offence occurs. Attacks against systems include **unauthorised access**, interference with data, disruption of services and deployment of ransomware. Computer-enabled offences include online impersonation, payment fraud, **identity theft**, extortion and the distribution of deceptive material. The categories can overlap: a stolen password may be used to enter a school system and then alter records or demand money.
+
+The impact is not limited to the cost of replacing equipment. A compromised account can expose personal information, interrupt teaching, damage an organisation’s reputation and undermine confidence in digital services. A school or small business may also face recovery costs, lost working time, investigation expenses and legal or regulatory obligations. Victims should not be blamed for being deceived; organisations need controls and reporting processes that make it easier to respond quickly.
+
+**Digital evidence and incident handling**
+
+Digital evidence may include email headers, message content, access logs, timestamps, device records, transaction references and network information. It can be altered or lost if people casually delete messages, reset devices or forward suspicious files. Preserve evidence using approved procedures, record who handled it and when, and avoid investigating beyond your authority. Staff should report what they observed without editing or embellishing the facts.
+
+A structured response normally involves preparation, identification, analysis, containment, eradication, recovery and lessons learned. Prioritise safety and continuity, isolate affected systems when authorised, reset credentials through trusted channels and restore from clean tested backups. NIST’s Cybersecurity Framework 2.0 describes coordinated response, analysis, mitigation and recovery activities; an organisation should adapt its plan to its size, legal duties and available resources.
+
+**Common attacks and their aims**
+
+A denial-of-service attack attempts to make a service unavailable, often by overwhelming it with traffic or requests. Ransomware is **malware** that blocks access to files or systems and demands payment; paying does not guarantee recovery. Spyware secretly monitors activity or collects information. **Identity theft** is fraudulent use of another person’s identifying information. **Phishing** uses deceptive messages or websites to obtain information or persuade someone to act unsafely. **Social engineering** manipulates human trust, fear, urgency or curiosity.
+
+**Defence and incident-response vocabulary**
+
+**Multi-factor authentication** (MFA) verifies identity using at least two different factor types. Patch management is the planned application of software fixes and security updates. Network segmentation divides a network into controlled sections so an intruders movement is limited. Evidence preservation protects logs, messages and records needed for investigation. Containment limits an incident’s spread or impact; eradication removes its cause; recovery restores systems safely. After recovery, teams review lessons and improve controls.
+
+**More forms of cybercrime and malicious software**
+
+A computer virus attaches itself to a file or program and may spread when that host is run. A worm can spread between systems without needing to attach to another program. A Trojan presents itself as legitimate or useful software while hiding harmful behaviour. Spyware secretly monitors activity or collects information. Ransomware blocks access to files or systems and demands payment. These categories describe different behaviours, although one malicious program may combine several techniques.
+
+Cybercrime may include online payment fraud, account takeover, impersonation, extortion, cyberstalking, data theft and attacks on public or private services. A denial-of-service attack aims to make a service unavailable. A distributed denial-of-service attack uses many devices or sources to generate traffic. The impact can include financial loss, interrupted learning, exposed personal data, reputational damage and loss of trust.
+
+**Security controls and the incident-response sequence**
+
+Preventive controls reduce the chance of an incident. Examples include **multi-factor authentication**, unique passwords, secure configuration, patch management, user training, network segmentation and least-privilege access. Detective controls help identify suspicious activity, such as monitoring alerts and reviewing logs. Recovery controls, including tested backups and documented restoration procedures, help return services to operation. No single control is sufficient; organisations use layers of safeguards.
+
+**Incident response** is a planned process for handling a security event. Preparation establishes people, tools and procedures. Identification determines whether an incident has occurred and what may be affected. Containment limits its spread. Evidence is preserved for investigation. Eradication removes the cause, recovery restores trustworthy services, and a lessons-learned review improves future controls. Staff should report promptly and avoid deleting messages, resetting devices or conducting unauthorised investigations.
+
+**Guided worked example**
+
+Study the reasoning process below. Notice how the example moves from facts to a justified action. Then apply the same method to a different situation.
+
+**Worked example: responding to a suspected phishing incident**
+
+**Situation:** Several students report a message that imitates the university portal and asks them to sign in to avoid account suspension.
+
+1. **Recognise indicators**
+
+  Look for an unusual sender address, unexpected urgency, a mismatched link destination, spelling inconsistencies and requests for passwords or verification codes. One indicator alone may not prove fraud, so verify independently.
+2. **Contain and communicate**
+
+  Report the message to the designated IT/security contact. Warn users through a trusted official channel. If credentials were entered, follow the approved account-reset and session-revocation procedure.
+3. **Preserve evidence**
+
+  Keep the original message, headers, link information, timestamps and relevant logs where safe and authorised. Do not forward the link to others or delete evidence before reporting.
+4. **Recover and learn**
+
+  Check affected accounts, monitor for suspicious activity, restore services if needed and explain what happened. Review filtering, multi-factor authentication, user training and reporting routes.
+
+**What to remember:** Incident response combines preparation, identification, containment, evidence preservation, recovery and lessons learned.
+
+**Case study: apply the principles**
+
+A staff member receives an urgent email asking them to reset a payroll password through an unfamiliar link. They should not use the link, should verify the request independently and report the message through the organisation’s security channel.
+
+**Study task:** Prepare a one-page response checklist for a small college after a staff member reports a suspected phishing message. Include immediate actions and prevention measures.
+
+**Key terms**
+
+Use these terms accurately when explaining the topic and analysing practical situations.
+
+- **phishing**
+- **malware**
+- **social engineering**
+- **identity theft**
+- **unauthorised access**
+- **incident response**
+- **backup**
+- **multi-factor authentication**
+
+**Further reading and authoritative references**
+
+Use these sources to deepen your understanding. Where a topic concerns Ghanaian law, consult the current official legislation and regulator guidance rather than relying on a general textbook.
+
+- [++Herman T. Tavani, Ethics and Technology (Wiley companion contents)++](https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=8462&itemId=1118281721)
+- [++ACM Code of Ethics and Professional Conduct++](https://www.acm.org/code-of-ethics)
+- [++NIST Cybersecurity Framework 2.0++](https://www.nist.gov/cyberframework)
+
+**Key takeaways**
+
+- Understand the central concepts and explain them in your own words.
+- Apply the principles to realistic computing situations, not only definitions.
+- Consider the people affected, the evidence available and the responsibilities involved.
+- Consult current primary sources whenever a legal or technical requirement may have changed.

@@ -1,0 +1,214 @@
+FIRST TEXT QUESTIONS
+Foundations of Computer Ethics — quiz questions from this conversation
+
+1. An audit trail supports:
+   A. Password sharing
+   B. Review and accountability
+   C. Anonymous changes
+   D. Concealment
+
+2. Ethics is the:
+   A. Study of computer hardware
+   B. Legal permission
+   C. Network protocol
+   D. Reasoned study of what people ought to do
+
+3. Personal or community beliefs about right and wrong is the definition of ______.
+   A. Network protocol
+   B. Morals
+   C. Left unexamined
+   D. Choose quickly
+
+4. Being answerable for decisions and actions is the definition of ______.
+   A. Integrity
+   B. Admin access
+   C. Accountability
+   D. Competing duties
+
+5. Record of actions and decisions for later review is the definition of ______.
+   A. Competing duties
+   B. Legal permission
+   C. Corporate social responsibility
+   D. Audit trail
+
+6. Transparency means openness about relevant decisions and practices.
+   [ ] True  [ ] False
+
+7. Consistency between stated principles and actual behaviour is the definition of ______.
+   A. Left unexamined
+   B. Integrity
+   C. Social and environmental effects as well as profit
+   D. Morals
+
+8. Privilege is:
+   A. Technical ability to access information
+   B. Legal ownership
+   C. Automatic permission
+   D. Public disclosure
+
+9. From the notes: Openness about relevant decisions and practices is the definition of ______.
+
+10. Which term describes openness about relevant decisions and practices?
+    A. Audit trail
+    B. Conflict of interest
+    C. Proportionality
+    D. Transparency
+
+11. Responsibilities or interests that conflict is the definition of ______.
+
+12. Reasoned study of what people ought to do is the definition of ______.
+    A. Hidden
+    B. Ethics
+    C. Technical ability to access information
+    D. Competing duties
+
+13. Person or group affected by a decision is the definition of ______.
+    A. Password sharing
+    B. Choose quickly
+    C. Forgotten
+    D. Stakeholder
+
+14. Which term describes authorisation to perform a particular action?
+    A. Descriptive ethics
+    B. Corporate social responsibility
+    C. Stakeholder
+    D. Permission
+
+15. CSR considers:
+    A. Hardware only
+    B. Advertising only
+    C. Social and environmental effects as well as profit
+    D. Profit only
+
+16. An audit trail means a record of actions and decisions for later review.
+    [ ] True  [ ] False
+
+17. Structured method for identifying facts, stakeholders, options and consequences is the definition of ______.
+    A. Stakeholder
+    B. Profit alone
+    C. Describe the problem clearly
+    D. Ethical decision process
+
+18. Which term describes a workplace with clear standards, fair procedures and safe reporting?
+    A. Audit trail
+    B. Ethical workplace
+    C. Proportionality
+    D. Transparency
+
+19. Rules recognised and enforced by a legal system is the definition of ______.
+    A. Law
+    B. Legal ownership
+    C. Describe the problem clearly
+    D. Automatic permission
+
+20. Which term describes being answerable for decisions and actions?
+    A. Law
+    B. Accountability
+    C. Integrity
+    D. Normative ethics
+
+21. Morals means the opposite of personal or community beliefs about right and wrong.
+    [ ] True  [ ] False
+
+22. Ethical decision process means the opposite of a structured method for identifying facts, stakeholders, options and consequences.
+    [ ] True  [ ] False
+
+23. Which term describes matching a response to seriousness and context?
+    A. Accountability
+    B. Ethical decision process
+    C. Proportionality
+    D. Competing duties
+
+24. Which term describes responsibilities or interests that conflict?
+    A. Morals
+    B. Competing duties
+    C. Ethics
+    D. Values
+
+25. Competing duties means responsibilities or interests that conflict.
+    [ ] True  [ ] False
+
+26. Which term describes a record of actions and decisions for later review?
+    A. Descriptive ethics
+    B. Stakeholder
+    C. Corporate social responsibility
+    D. Audit trail
+
+27. Which term describes a record of actions and decisions for later review?
+    A. Descriptive ethics
+    B. Stakeholder
+    C. Corporate social responsibility
+    D. Audit trail
+
+28. Integrity means the opposite of consistency between stated principles and actual behaviour.
+    [ ] True  [ ] False
+
+29. Normative ethics means the opposite of the study of how people ought to behave.
+    [ ] True  [ ] False
+
+30. Which term describes technical ability to access a system or information?
+    A. Normative ethics
+    B. Privilege
+    C. Law
+    D. Integrity
+
+31. Priorities such as honesty, fairness, privacy and respect is the definition of ______.
+    A. Values
+    B. Software settings
+    C. Describe the problem clearly
+    D. Automatic permission
+
+32. Values means priorities such as honesty, fairness, privacy and respect.
+    [ ] True  [ ] False
+
+33. Ethics means the reasoned study of what people ought to do.
+    [ ] True  [ ] False
+
+34. Proportionality means the opposite of matching a response to seriousness and context.
+    [ ] True  [ ] False
+
+35. Study of how people ought to behave is the definition of ______.
+    A. How many users exist
+    B. Study of computer hardware
+    C. Technical ability to access information
+    D. Normative ethics
+
+36. Normative ethics asks:
+    A. How many users exist
+    B. Device cost
+    C. How people ought to behave
+    D. App popularity
+
+37. Stakeholder means the opposite of a person or group affected by a decision.
+    [ ] True  [ ] False
+
+38. Which term describes a situation where personal interests may improperly affect judgement?
+    A. Ethics
+    B. Conflict of interest
+    C. Morals
+    D. Values
+
+39. Accountability means the opposite of being answerable for decisions and actions.
+    [ ] True  [ ] False
+
+40. Matching a response to seriousness and context is the definition of ______.
+
+41. Consideration of social and environmental effects as well as profit is the definition of ______.
+    A. App popularity
+    B. Automatic permission
+    C. Corporate social responsibility
+    D. Admin access
+
+42. Descriptive ethics means the study of what people actually do.
+    [ ] True  [ ] False
+
+43. Study of what people actually do is the definition of ______.
+
+44. Which term describes confidence that people and organisations will act responsibly?
+    A. Accountability
+    B. Competing duties
+    C. Ethical decision process
+    D. Trust
+
+45. Q16: An audit trail means a record of actions and decisions for later review.
+    [ ] True  [ ] False

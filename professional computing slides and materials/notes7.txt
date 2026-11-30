@@ -1,0 +1,119 @@
+**Ethical Practices in Software Development**
+
+Apply ethical thinking throughout software planning, design, development, testing and maintenance.
+
+**Learning outcomes**
+
+Here are the ideas and skills you should understand from this lesson:
+
+- Identify ethical risks in software projects.
+- Explain the importance of requirements, testing and accessibility.
+- Apply privacy, security, fairness and accountability throughout development.
+
+**Detailed lesson reading**
+
+**Ethics throughout the development lifecycle**
+
+Software decisions affect people long after a system is released. Ethical practice should be considered during **requirements** gathering, design, implementation, **testing**, deployment and **maintenance**. Teams should ask who may benefit, who may be excluded, what data is required and what could go wrong.
+
+**Requirements and design**
+
+**Requirements** should reflect real user needs and relevant obligations. Include **accessibility**, privacy, security, reliability and understandable communication. Avoid collecting unnecessary personal data or designing interfaces that manipulate users into choices they do not understand.
+
+**Testing and quality**
+
+**Testing** should cover expected behaviour, failures, security, **usability** and **accessibility**. Include users with different needs and devices where possible. Document defects and known limitations. Do not conceal serious problems merely to meet a release date.
+
+**Deployment and maintenance**
+
+After release, monitor performance and security, provide updates, respond to incidents and review user feedback. When software makes decisions that significantly affect people, provide suitable transparency, human review and a way to correct errors.
+
+**Requirements, stakeholder participation and inclusive design**
+
+Software **requirements** should describe the problem to be solved, the people who will use or be affected by the system, and the conditions under which it must operate. **Requirements** gathering should include different user groups rather than relying only on the assumptions of the project sponsor. A system designed for a fast laptop and stable broadband may fail for a student using an older phone and limited mobile data.
+
+Inclusive design considers disability, language, device capability, connectivity, age, digital confidence and different working environments. **Accessibility** features such as keyboard operation, readable contrast, captions, labels and screen-reader support should be built into the design and tested. Security and privacy **requirements** should be written as testable **requirements**, not vague statements such as “make it safe.”
+
+**Secure engineering, testing and responsible release**
+
+Secure software development uses threat modelling, code review, dependency management, secure configuration, secrets protection and **testing** throughout the lifecycle. Teams should validate input, handle errors safely, protect credentials, apply least privilege and keep third-party components updated. A vulnerability in a library can affect an application even when the organisation did not write that library itself.
+
+**Testing** should include normal use, unusual input, boundary conditions, **accessibility**, performance, recovery and security. A release decision should consider the severity and likelihood of known defects, the users who may be harmed and whether safeguards or workarounds are available. After release, teams need monitoring, patching, support, backup and a plan for retiring the system. Responsible engineering continues for as long as people depend on the software.
+
+**The software lifecycle and maintenance**
+
+A **software lifecycle** includes **requirements**, planning, design, implementation, **testing**, deployment, operation, **maintenance** and retirement. A successful launch does not end ethical responsibility. **Maintenance** includes correcting defects, applying security updates, improving compatibility, monitoring performance and responding to feedback. A system needs support and retirement plans so people are not left relying on unsafe or unsupported software.
+
+**Quality, security and human oversight**
+
+**Quality assurance** is planned work used to build confidence that a product meets **requirements**; **testing** is one activity within it. Validation asks whether the product solves the users’ real problem, while verification checks whether it was built according to specification. Security, **accessibility**, **usability** and recovery **testing** examine different risks. **Human oversight** matters when automated decisions have significant effects: a person should review evidence, correct inaccurate data and challenge unfair outcomes.
+
+**Verification, validation, quality assurance and quality control**
+
+Verification asks whether a product has been built according to its specified **requirements**. Validation asks whether the product meets the real needs of its intended users. A system can pass its technical specification and still fail to solve the problem users actually have. **Quality assurance** is planned work intended to prevent defects and provide confidence in the development process. Quality control focuses on checking outputs and identifying defects. **Testing** is one part of these wider quality activities.
+
+Different tests examine different risks. Functional tests check whether features behave as expected. **Usability** tests examine whether people can use the product effectively. **Accessibility** tests examine whether people with different abilities can access it. Security tests look for weaknesses that could expose systems or data. Recovery tests check whether services and information can be restored after failure. Test results, limitations and unresolved defects should be recorded honestly.
+
+**Algorithmic bias, responsible AI and human review**
+
+Algorithmic bias occurs when a system produces unfair or systematically unequal outcomes. It can arise from unrepresentative training data, historical discrimination, unsuitable measurements, design choices or the way people use a system. For example, an automated student-support tool may wrongly flag learners who have intermittent internet access as disengaged. Teams should examine data quality, test outcomes across relevant groups, document limitations and provide a way to challenge errors.
+
+Responsible AI requires attention to purpose, transparency, privacy, safety, fairness, accountability and human impact throughout the lifecycle. **Human oversight** is especially important when automated decisions affect education, employment, finance, health or access to essential services. Reviewers need enough information and authority to question an output rather than simply approve it. A person should be able to correct inaccurate information and seek review where appropriate.
+
+**Guided worked example**
+
+Study the reasoning process below. Notice how the example moves from facts to a justified action. Then apply the same method to a different situation.
+
+**Worked example: an automated scholarship screening system**
+
+**Situation:** A college uses software to rank scholarship applicants. Testing shows that applicants from areas with unreliable internet receive lower scores because they submit forms later.
+
+1. **Define the intended purpose**
+
+  The system is meant to assess eligibility and merit, not to reward applicants for having better connectivity.
+2. **Investigate the source of bias**
+
+  Check whether submission time is a valid criterion, whether missing data is treated unfairly and whether the training or historical data reflects unequal access.
+3. **Test and validate**
+
+  Compare outcomes across relevant groups, test realistic edge cases and ask affected users whether the process works for them. Verification against the specification is not enough if the specification itself is unfair.
+4. **Add safeguards**
+
+  Remove or justify the problematic feature, provide an accessible alternative, enable human review and give applicants a way to correct errors or appeal. Monitor results after deployment.
+
+**What to remember:** A system can function exactly as coded and still produce an unfair result. Validation asks whether it solves the right problem for real users.
+
+**Case study: apply the principles**
+
+A team discovers that its automated scholarship screening tool wrongly excludes applicants whose names contain certain characters. The team should pause or limit the harmful decision, investigate the cause, correct the rule and provide human review.
+
+**Study task:** Sketch a simple development checklist for a student-record application. Include requirements, privacy, security, accessibility, testing, deployment and maintenance.
+
+**Key terms**
+
+Use these terms accurately when explaining the topic and analysing practical situations.
+
+- **software lifecycle**
+- **requirements**
+- **accessibility**
+- **usability**
+- **quality assurance**
+- **testing**
+- **privacy by design**
+- **maintenance**
+- **human oversight**
+
+**Further reading and authoritative references**
+
+Use these sources to deepen your understanding. Where a topic concerns Ghanaian law, consult the current official legislation and regulator guidance rather than relying on a general textbook.
+
+- [++George W. Reynolds, Ethics in Information Technology (5th ed., Cengage)++](https://books.google.com/books?id=v6wIzgEACAAJ)
+- [++Herman T. Tavani, Ethics and Technology (Wiley companion contents)++](https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=8462&itemId=1118281721)
+- [++ACM Code of Ethics and Professional Conduct++](https://www.acm.org/code-of-ethics)
+
+**Key takeaways**
+
+- Understand the central concepts and explain them in your own words.
+- Apply the principles to realistic computing situations, not only definitions.
+- Consider the people affected, the evidence available and the responsibilities involved.
+- Consult current primary sources whenever a legal or technical requirement may have changed.
