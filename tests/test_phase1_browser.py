@@ -2,7 +2,11 @@
 
 from pathlib import Path
 
-from course_agent.browser import build_channel_fallback_order, is_login_page
+from course_agent.browser import (
+    build_channel_fallback_order,
+    is_login_page,
+    select_authenticated_url,
+)
 from course_agent.config import AppConfig, load_config
 
 
@@ -27,6 +31,19 @@ def test_is_login_page_detection():
         )
         is False
     )
+
+
+def test_select_authenticated_url():
+    assert (
+        select_authenticated_url(
+            [
+                "https://learn-africa-five.vercel.app/login",
+                "https://learn-africa-five.vercel.app/learn/course/abc/lesson/123",
+            ]
+        )
+        == "https://learn-africa-five.vercel.app/learn/course/abc/lesson/123"
+    )
+    assert select_authenticated_url(["about:blank", "https://learn-africa-five.vercel.app/login"]) is None
 
 
 def test_load_config_defaults(monkeypatch, tmp_path: Path):

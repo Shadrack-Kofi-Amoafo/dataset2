@@ -36,38 +36,44 @@ def main() -> int:
         print(f"Page title        : {info.page_title}")
         print()
 
-        if is_login_page(info.current_url):
-            print("ACTION REQUIRED: LearnAfrica redirected you to the login page.")
-            print("1. Log into LearnAfrica manually in the open browser window.")
-            print("2. Wait until your course/lesson page loads.")
-            print("3. Come back here and press ENTER to confirm your session.")
-            input("\nPress ENTER after you have logged in... ")
-
-            # Navigate back to target URL if login landed on dashboard/home
-            if is_login_page(browser.page.url):
-                print("\nWarning: It looks like the browser is still on a login page.")
-                print(f"Current URL: {browser.page.url}")
-                return 1
-
-            if config.target_url not in browser.page.url:
-                print("Navigating to your target lesson URL...")
-                info = browser.goto(config.target_url)
-            else:
-                info = browser.goto(browser.page.url)
-
-            print("\n=== Session Check After Login ===")
-            print(f"Current URL       : {info.current_url}")
-            print(f"Page title        : {info.page_title}")
-            if is_login_page(info.current_url):
-                print("STATUS: Still redirected to login. Please retry logging in.")
-                return 1
-            print("STATUS: Logged in! Your session is now saved in .browser_profile/.")
-            print("Close check: Run this script a second time to verify you stay logged in.")
-        else:
+        if not is_login_page(info.current_url):
             print("STATUS: Already authenticated! Your saved browser session worked.")
             input("\nPress ENTER to close the browser window... ")
+            return 0
 
-    return 0
+        print("ACTION REQUIRED: LearnAfrica redirected you to the login page.")
+        print("1. Switch to the open Microsoft Edge window.")
+        print("2. Log in with your Email + Password (recommended if Google blocks automation).")
+        print("3. Wait until your dashboard or lesson page fully loads.")
+        print("4. Return here and press ENTER (or type 'q' then ENTER to quit).")
+
+        while True:
+            response = input("\nPress ENTER after you have logged in (or 'q' to quit): ").strip().lower()
+            if response == "q":
+                print("Exited without confirming login.")
+                return 1
+
+            # Check if login completed in another tab (e.g., OAuth popup/tab)
+            browser.switch_to_authenticated_tab()
+
+            # Always test navigating to the target lesson URL to verify cookies/session
+            print("Checking session against your target lesson URL...")
+            info = browser.goto(config.target_url)
+
+            print("\n=== Session Check ===")
+            print(f"Current URL       : {info.current_url}")
+            print(f"Page title        : {info.page_title}")
+
+            if not is_login_page(info.current_url):
+                print("\nSTATUS: Logged in! Your session is now saved in .browser_profile/.")
+                print("Verification tip: Run this script one more time to confirm you stay logged in.")
+                input("\nPress ENTER to close the browser window... ")
+                return 0
+
+            print("\nStill redirected to login.")
+            print("Open tabs detected:", browser.open_urls())
+            print("Finish signing in inside the Edge window (Email + Password works most reliably),")
+            print("then press ENTER again.")
 
 
 if __name__ == "__main__":

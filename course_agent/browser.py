@@ -50,6 +50,17 @@ def is_login_page(url: str) -> bool:
     return any(marker in lowered for marker in login_markers)
 
 
+def select_authenticated_url(urls: Iterable[str]) -> str | None:
+    """Return the first non-blank, non-login URL from open browser tabs, if any."""
+    for url in urls:
+        cleaned = url.strip()
+        if not cleaned or cleaned.startswith(("about:", "chrome:", "edge:")):
+            continue
+        if not is_login_page(cleaned):
+            return cleaned
+    return None
+
+
 class PersistentBrowserManager:
     """Context manager for a Playwright persistent browser session."""
 
@@ -109,10 +120,30 @@ class PersistentBrowserManager:
 
     @property
     def page(self) -> Page:
-        """Return the active browser page."""
-        if self._page is None:
+        """Return the active browser page, recovering if the original tab closed."""
+        if self._context is None:
             raise RuntimeError("Browser session has not been started yet.")
+        open_pages = [p for p in self._context.pages if not p.is_closed()]
+        if self._page is None or self._page.is_closed():
+            self._page = open_pages[0] if open_pages else self._context.new_page()
         return self._page
+
+    def switch_to_authenticated_tab(self) -> Page:
+        """Prefer an open non-login tab (helpful when OAuth opens a new tab)."""
+        if self._context is None:
+            raise RuntimeError("Browser session has not been started yet.")
+        open_pages = [p for p in self._context.pages if not p.is_closed()]
+        for candidate in open_pages:
+            if select_authenticated_url([candidate.url]) is not None:
+                self._page = candidate
+                return candidate
+        return self.page
+
+    def open_urls(self) -> list[str]:
+        """List URLs of all currently open tabs in the browser context."""
+        if self._context is None:
+            return []
+        return [p.url for p in self._context.pages if not p.is_closed()]
 
     def goto(self, url: str) -> BrowserSessionInfo:
         """Navigate to a URL and return current session metadata."""
