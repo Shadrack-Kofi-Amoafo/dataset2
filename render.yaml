@@ -4,5 +4,5 @@ services:
     runtime: static
     rootDir: quiz-app
     buildCommand: npm ci && npm run build
-    staticPublishPath: dist
+    staticPublishPath: ./dist
     autoDeploy: true
