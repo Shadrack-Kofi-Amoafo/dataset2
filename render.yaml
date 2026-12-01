@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: professional-computing-quiz
+    runtime: static
+    rootDir: quiz-app
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    autoDeploy: true

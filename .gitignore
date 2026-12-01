@@ -14,11 +14,15 @@ __pycache__/
 .browser_profile/
 
 # Runtime state, extracted notes, and generated reports
-data/
-reports/
-extracted/
+/data/
+/reports/
+/extracted/
 *.db
 *.sqlite3
+
+# React quiz app build artifacts
+quiz-app/node_modules/
+quiz-app/dist/
 
 # OS / Editor files
 .DS_Store

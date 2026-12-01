@@ -1,0 +1,2489 @@
+[
+  {
+    "id": "lesson-1-question-1",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 1,
+    "prompt": "An audit trail supports:",
+    "options": [
+      "Password sharing",
+      "Review and accountability",
+      "Anonymous changes",
+      "Concealment"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Review and accountability. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-2",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 2,
+    "prompt": "Ethics is the:",
+    "options": [
+      "Study of computer hardware",
+      "Legal permission",
+      "Network protocol",
+      "Reasoned study of what people ought to do"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Reasoned study of what people ought to do. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-3",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 3,
+    "prompt": "Personal or community beliefs about right and wrong is the definition of ______.",
+    "options": [
+      "Network protocol",
+      "Morals",
+      "Left unexamined",
+      "Choose quickly"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Morals. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-4",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 4,
+    "prompt": "Being answerable for decisions and actions is the definition of ______.",
+    "options": [
+      "Integrity",
+      "Admin access",
+      "Accountability",
+      "Competing duties"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Accountability. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-5",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 5,
+    "prompt": "Record of actions and decisions for later review is the definition of ______.",
+    "options": [
+      "Competing duties",
+      "Legal permission",
+      "Corporate social responsibility",
+      "Audit trail"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Audit trail. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-6",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 6,
+    "prompt": "Transparency means openness about relevant decisions and practices.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is True. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-7",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 7,
+    "prompt": "Consistency between stated principles and actual behaviour is the definition of ______.",
+    "options": [
+      "Left unexamined",
+      "Integrity",
+      "Social and environmental effects as well as profit",
+      "Morals"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Integrity. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-8",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 8,
+    "prompt": "Privilege is:",
+    "options": [
+      "Technical ability to access information",
+      "Legal ownership",
+      "Automatic permission",
+      "Public disclosure"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Technical ability to access information. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-9",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 9,
+    "prompt": "From the notes: Openness about relevant decisions and practices is the definition of ______.",
+    "options": [
+      "Audit trail",
+      "Transparency",
+      "Proportionality",
+      "Stakeholder"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Transparency. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-10",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 10,
+    "prompt": "Which term describes openness about relevant decisions and practices?",
+    "options": [
+      "Audit trail",
+      "Conflict of interest",
+      "Proportionality",
+      "Transparency"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Transparency. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-11",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 11,
+    "prompt": "Responsibilities or interests that conflict is the definition of ______.",
+    "options": [
+      "Morals",
+      "Competing duties",
+      "Ethics",
+      "Values"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Competing duties. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-12",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 12,
+    "prompt": "Reasoned study of what people ought to do is the definition of ______.",
+    "options": [
+      "Hidden",
+      "Ethics",
+      "Technical ability to access information",
+      "Competing duties"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Ethics. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-13",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 13,
+    "prompt": "Person or group affected by a decision is the definition of ______.",
+    "options": [
+      "Password sharing",
+      "Choose quickly",
+      "Forgotten",
+      "Stakeholder"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Stakeholder. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-14",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 14,
+    "prompt": "Which term describes authorisation to perform a particular action?",
+    "options": [
+      "Descriptive ethics",
+      "Corporate social responsibility",
+      "Stakeholder",
+      "Permission"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Permission. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-15",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 15,
+    "prompt": "CSR considers:",
+    "options": [
+      "Hardware only",
+      "Advertising only",
+      "Social and environmental effects as well as profit",
+      "Profit only"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Social and environmental effects as well as profit. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-16",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 16,
+    "prompt": "An audit trail means a record of actions and decisions for later review.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is True. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-17",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 17,
+    "prompt": "Structured method for identifying facts, stakeholders, options and consequences is the definition of ______.",
+    "options": [
+      "Stakeholder",
+      "Profit alone",
+      "Describe the problem clearly",
+      "Ethical decision process"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Ethical decision process. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-18",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 18,
+    "prompt": "Which term describes a workplace with clear standards, fair procedures and safe reporting?",
+    "options": [
+      "Audit trail",
+      "Ethical workplace",
+      "Proportionality",
+      "Transparency"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Ethical workplace. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-19",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 19,
+    "prompt": "Rules recognised and enforced by a legal system is the definition of ______.",
+    "options": [
+      "Law",
+      "Legal ownership",
+      "Describe the problem clearly",
+      "Automatic permission"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Law. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-20",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 20,
+    "prompt": "Which term describes being answerable for decisions and actions?",
+    "options": [
+      "Law",
+      "Accountability",
+      "Integrity",
+      "Normative ethics"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Accountability. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-21",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 21,
+    "prompt": "Morals means the opposite of personal or community beliefs about right and wrong.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-22",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 22,
+    "prompt": "Ethical decision process means the opposite of a structured method for identifying facts, stakeholders, options and consequences.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-23",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 23,
+    "prompt": "Which term describes matching a response to seriousness and context?",
+    "options": [
+      "Accountability",
+      "Ethical decision process",
+      "Proportionality",
+      "Competing duties"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Proportionality. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-24",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 24,
+    "prompt": "Which term describes responsibilities or interests that conflict?",
+    "options": [
+      "Morals",
+      "Competing duties",
+      "Ethics",
+      "Values"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Competing duties. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-25",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 25,
+    "prompt": "Competing duties means responsibilities or interests that conflict.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is True. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-26",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 26,
+    "prompt": "Which term describes a record of actions and decisions for later review?",
+    "options": [
+      "Descriptive ethics",
+      "Stakeholder",
+      "Corporate social responsibility",
+      "Audit trail"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Audit trail. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-28",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 28,
+    "prompt": "Integrity means the opposite of consistency between stated principles and actual behaviour.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-29",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 29,
+    "prompt": "Normative ethics means the opposite of the study of how people ought to behave.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-30",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 30,
+    "prompt": "Which term describes technical ability to access a system or information?",
+    "options": [
+      "Normative ethics",
+      "Privilege",
+      "Law",
+      "Integrity"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Privilege. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-31",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 31,
+    "prompt": "Priorities such as honesty, fairness, privacy and respect is the definition of ______.",
+    "options": [
+      "Values",
+      "Software settings",
+      "Describe the problem clearly",
+      "Automatic permission"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Values. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-32",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 32,
+    "prompt": "Values means priorities such as honesty, fairness, privacy and respect.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is True. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-33",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 33,
+    "prompt": "Ethics means the reasoned study of what people ought to do.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is True. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-34",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 34,
+    "prompt": "Proportionality means the opposite of matching a response to seriousness and context.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-35",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 35,
+    "prompt": "Study of how people ought to behave is the definition of ______.",
+    "options": [
+      "How many users exist",
+      "Study of computer hardware",
+      "Technical ability to access information",
+      "Normative ethics"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Normative ethics. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-36",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 36,
+    "prompt": "Normative ethics asks:",
+    "options": [
+      "How many users exist",
+      "Device cost",
+      "How people ought to behave",
+      "App popularity"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is How people ought to behave. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-37",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 37,
+    "prompt": "Stakeholder means the opposite of a person or group affected by a decision.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-38",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 38,
+    "prompt": "Which term describes a situation where personal interests may improperly affect judgement?",
+    "options": [
+      "Ethics",
+      "Conflict of interest",
+      "Morals",
+      "Values"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Conflict of interest. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-39",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 39,
+    "prompt": "Accountability means the opposite of being answerable for decisions and actions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-40",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 40,
+    "prompt": "Matching a response to seriousness and context is the definition of ______.",
+    "options": [
+      "Accountability",
+      "Proportionality",
+      "Audit trail",
+      "Ethics"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Proportionality. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-41",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 41,
+    "prompt": "Consideration of social and environmental effects as well as profit is the definition of ______.",
+    "options": [
+      "App popularity",
+      "Automatic permission",
+      "Corporate social responsibility",
+      "Admin access"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Corporate social responsibility. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-42",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 42,
+    "prompt": "Descriptive ethics means the study of what people actually do.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is True. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-43",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 43,
+    "prompt": "Study of what people actually do is the definition of ______.",
+    "options": [
+      "Descriptive ethics",
+      "Normative ethics",
+      "Meta-ethics",
+      "Virtue ethics"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Descriptive ethics. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-44",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 44,
+    "prompt": "Which term describes confidence that people and organisations will act responsibly?",
+    "options": [
+      "Accountability",
+      "Competing duties",
+      "Ethical decision process",
+      "Trust"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Trust. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-1-question-45",
+    "lesson": 1,
+    "lessonTitle": "The Foundations of Computer Ethics",
+    "number": 45,
+    "prompt": "Q16: An audit trail means a record of actions and decisions for later review.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is True. Review this concept in Notes 1: The Foundations of Computer Ethics."
+  },
+  {
+    "id": "lesson-2-question-1",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 1,
+    "prompt": "Code of ethics means the opposite of professional principles guiding conduct and judgement.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-2",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 2,
+    "prompt": "Punishment for raising a concern is the definition of ______.",
+    "options": [
+      "Credential",
+      "Rewarded",
+      "A level of knowledge or skill",
+      "Retaliation"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Retaliation. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-3",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 3,
+    "prompt": "Which term describes risk from someone with legitimate access?",
+    "options": [
+      "Competence",
+      "Insider threat",
+      "Professionalism",
+      "Confidentiality"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Insider threat. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-4",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 4,
+    "prompt": "Which term describes access limited to information required for duties?",
+    "options": [
+      "Continuing professional development",
+      "Credential",
+      "Certification",
+      "Need to know"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Need to know. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-5",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 5,
+    "prompt": "Access limited to information required for duties is the definition of ______.",
+    "options": [
+      "Deleting logs",
+      "Perfect ethics",
+      "Need to know",
+      "Privileged access"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Need to know. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-6",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 6,
+    "prompt": "Continuing professional development means the opposite of ongoing learning to keep knowledge current.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-7",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 7,
+    "prompt": "Elevated access to systems or sensitive information is the definition of ______.",
+    "options": [
+      "Skipping checks",
+      "Need to know",
+      "Acceptable-use policy",
+      "Privileged access"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Privileged access. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-8",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 8,
+    "prompt": "Conduct demonstrating competence, responsibility and respect is the definition of ______.",
+    "options": [
+      "Professional conduct",
+      "Conflict of interest",
+      "Least privilege",
+      "Credential"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Professional conduct. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-9",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 9,
+    "prompt": "Certification means formal recognition of demonstrated knowledge or skill.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is True. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-10",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 10,
+    "prompt": "Retaliation means punishment for raising a concern.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is True. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-11",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 11,
+    "prompt": "Knowledge and skill needed for a task is the definition of ______.",
+    "options": [
+      "A user is popular",
+      "Unnecessary",
+      "Access review",
+      "Competence"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Competence. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-12",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 12,
+    "prompt": "Which term describes information used to authenticate a user?",
+    "options": [
+      "Least privilege",
+      "Conflict of interest",
+      "Privileged access",
+      "Credential"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Credential. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-13",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 13,
+    "prompt": "Conflict of interest means the opposite of personal interests that may improperly influence judgement.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-14",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 14,
+    "prompt": "Which term describes an organisation supporting standards in a profession?",
+    "options": [
+      "Least privilege",
+      "Conflict of interest",
+      "Privileged access",
+      "Professional body"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Professional body. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-15",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 15,
+    "prompt": "Competence means the opposite of knowledge and skill needed for a task.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-16",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 16,
+    "prompt": "Continuing development keeps skills:",
+    "options": [
+      "Current",
+      "Unchanged",
+      "Unnecessary",
+      "Secret"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Current. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-17",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 17,
+    "prompt": "Need to know means the opposite of access limited to information required for duties.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-18",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 18,
+    "prompt": "Professionalism means conduct demonstrating competence, responsibility and respect.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is True. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-19",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 19,
+    "prompt": "Which term describes checking whether permissions remain necessary?",
+    "options": [
+      "Retaliation",
+      "Need to know",
+      "Access review",
+      "Authorisation"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Access review. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-20",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 20,
+    "prompt": "Professional competence includes:",
+    "options": [
+      "Pretending expertise",
+      "Skipping checks",
+      "Knowing one's limits",
+      "Avoiding training"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Knowing one's limits. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-21",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 21,
+    "prompt": "Which term describes responsibility to take reasonable steps to avoid harm?",
+    "options": [
+      "Whistleblowing",
+      "Acceptable-use policy",
+      "Code of ethics",
+      "Duty of care"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Duty of care. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-22",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 22,
+    "prompt": "Privileged access means the opposite of elevated access to systems or sensitive information.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is False. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-23",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 23,
+    "prompt": "Personal interests that may improperly influence judgement is the definition of ______.",
+    "options": [
+      "Conflict of interest",
+      "Only for authorised work purposes",
+      "Sharing credentials",
+      "For side businesses"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Conflict of interest. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-24",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 24,
+    "prompt": "Acceptable-use policy means rules describing permitted and prohibited system use.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is True. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-25",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 25,
+    "prompt": "Professional principles guiding conduct and judgement is the definition of ______.",
+    "options": [
+      "Code of ethics",
+      "Acceptable-use policy",
+      "Professional body",
+      "Certification"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Code of ethics. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-26",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 26,
+    "prompt": "Information used to authenticate a user is the definition of ______.",
+    "options": [
+      "Credential",
+      "Authentication",
+      "Authorisation",
+      "Privilege"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Credential. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-27",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 27,
+    "prompt": "A conflict of interest should be:",
+    "options": [
+      "Concealed",
+      "Ignored",
+      "Rewarded",
+      "Declared and managed"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Declared and managed. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-28",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 28,
+    "prompt": "Ongoing learning to keep knowledge current is the definition of ______.",
+    "options": [
+      "Continuing professional development",
+      "Certification",
+      "Access review",
+      "Duty of care"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Continuing professional development. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-2-question-29",
+    "lesson": 2,
+    "lessonTitle": "Ethical Duties of IT Workers and Users",
+    "number": 29,
+    "prompt": "Reporting illegal, unethical or dangerous practices is the definition of ______.",
+    "options": [
+      "Whistleblowing",
+      "Retaliation",
+      "Incident response",
+      "Audit trail"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Whistleblowing. Review this concept in Notes 2: Ethical Duties of IT Workers and Users."
+  },
+  {
+    "id": "lesson-3-question-1",
+    "lesson": 3,
+    "lessonTitle": "Computer and Internet Crime",
+    "number": 1,
+    "prompt": "Network segmentation can:",
+    "options": [
+      "Limit movement across a network",
+      "Disable monitoring",
+      "Remove authentication",
+      "Publish records"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Limit movement across a network. Review this concept in Notes 3: Computer and Internet Crime."
+  },
+  {
+    "id": "lesson-3-question-2",
+    "lesson": 3,
+    "lessonTitle": "Computer and Internet Crime",
+    "number": 2,
+    "prompt": "Incident response begins with:",
+    "options": [
+      "Deleting logs",
+      "Preparation",
+      "Paying immediately",
+      "Public blame"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Preparation. Review this concept in Notes 3: Computer and Internet Crime."
+  },
+  {
+    "id": "lesson-3-question-3",
+    "lesson": 3,
+    "lessonTitle": "Computer and Internet Crime",
+    "number": 3,
+    "prompt": "Which term describes removing the cause of an incident?",
+    "options": [
+      "Recovery",
+      "Containment",
+      "Incident response",
+      "Eradication"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Eradication. Review this concept in Notes 3: Computer and Internet Crime."
+  },
+  {
+    "id": "lesson-3-question-4",
+    "lesson": 3,
+    "lessonTitle": "Computer and Internet Crime",
+    "number": 4,
+    "prompt": "Which term describes limiting accounts to the access they need?",
+    "options": [
+      "Identity theft",
+      "Least privilege",
+      "Unauthorised access",
+      "Denial of service"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Least privilege. Review this concept in Notes 3: Computer and Internet Crime."
+  },
+  {
+    "id": "lesson-4-question-1",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 1,
+    "prompt": "Which term describes a technical or organisational measure protecting information?",
+    "options": [
+      "Surveillance",
+      "Privacy notice",
+      "Profiling",
+      "Security safeguard"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Security safeguard. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-2",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 2,
+    "prompt": "Purpose specification defines:",
+    "options": [
+      "Who owns the internet",
+      "Device speed",
+      "Password length",
+      "Why data is collected"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Why data is collected. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-3",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 3,
+    "prompt": "A privacy notice explains:",
+    "options": [
+      "Source code",
+      "Relevant data practices",
+      "Other passwords",
+      "Quiz answers"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Relevant data practices. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-4",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 4,
+    "prompt": "Information that identifies or can identify an individual is:",
+    "options": [
+      "Personal data",
+      "Do not keep data longer than necessary",
+      "Public weather",
+      "Only password length"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Personal data. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-5",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 5,
+    "prompt": "Which term describes monitoring people or activities?",
+    "options": [
+      "At disposal",
+      "After a breach only",
+      "Surveillance",
+      "Repair a server"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Surveillance. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-6",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 6,
+    "prompt": "Which term describes considering privacy from the beginning of a project?",
+    "options": [
+      "Personal data",
+      "Purpose specification",
+      "Privacy by design",
+      "Identifiability"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Privacy by design. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-7",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 7,
+    "prompt": "Which term describes an entity processing data on behalf of a controller?",
+    "options": [
+      "Data processor",
+      "Identifiability",
+      "Purpose specification",
+      "Personal data"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Data processor. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-8",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 8,
+    "prompt": "Which term describes disclosing information to another person or organisation?",
+    "options": [
+      "Data sharing",
+      "Data subject",
+      "Security safeguard",
+      "Data controller"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Data sharing. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-9",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 9,
+    "prompt": "Access controls restrict data to:",
+    "options": [
+      "All visitors",
+      "Social media",
+      "Authorised people",
+      "Search engines"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Authorised people. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-10",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 10,
+    "prompt": "Ability to identify a person directly or indirectly is:",
+    "options": [
+      "Identifiability",
+      "Repair a server",
+      "Data lifecycle",
+      "Privacy by design"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Identifiability. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-11",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 11,
+    "prompt": "Organisation determining purposes and means of processing is:",
+    "options": [
+      "At disposal",
+      "Re-identification",
+      "Compress images",
+      "Data controller"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Data controller. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-12",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 12,
+    "prompt": "Retention limitation means:",
+    "options": [
+      "Never delete",
+      "Publish old data",
+      "Do not keep data longer than necessary",
+      "Keep backups forever"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Do not keep data longer than necessary. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-13",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 13,
+    "prompt": "Which term describes stages of collection, use, storage, sharing and disposal?",
+    "options": [
+      "Privacy by design",
+      "Data lifecycle",
+      "Data breach",
+      "Access control"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Data lifecycle. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-14",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 14,
+    "prompt": "Keeping personal data only as long as necessary is:",
+    "options": [
+      "Delete accounts",
+      "Social media",
+      "Retention limitation",
+      "Identifies or can identify a person"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Retention limitation. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-15",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 15,
+    "prompt": "Which term describes linking data thought anonymous back to an individual?",
+    "options": [
+      "Re-identification",
+      "Privacy notice",
+      "Surveillance",
+      "Profiling"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Re-identification. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-16",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 16,
+    "prompt": "Explanation of personal-data practices is:",
+    "options": [
+      "Privacy notice",
+      "Routine update",
+      "Whether collection and use are appropriate",
+      "After complaints"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Privacy notice. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-17",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 17,
+    "prompt": "Privacy by design begins:",
+    "options": [
+      "At disposal",
+      "After a breach only",
+      "At the start of a project",
+      "After complaints"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is At the start of a project. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-18",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 18,
+    "prompt": "Which term describes an organisation determining purposes and means of processing?",
+    "options": [
+      "Data processor",
+      "Data controller",
+      "Data subject",
+      "Security safeguard"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Data controller. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-19",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 19,
+    "prompt": "Privacy differs from security because privacy also concerns:",
+    "options": [
+      "Only password length",
+      "Only backups",
+      "Whether collection and use are appropriate",
+      "Only encryption"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Whether collection and use are appropriate. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-20",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 20,
+    "prompt": "Which term describes sensitive personal information receiving additional protection?",
+    "options": [
+      "Data accuracy",
+      "Data minimisation",
+      "Retention limitation",
+      "Special personal data"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Special personal data. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-4-question-21",
+    "lesson": 4,
+    "lessonTitle": "Data Privacy and Responsible Information Handling",
+    "number": 21,
+    "prompt": "Limiting information access to authorised people is:",
+    "options": [
+      "Only password length",
+      "Share widely",
+      "Access control",
+      "After a breach only"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Access control. Review this concept in Notes 4: Data Privacy and Responsible Information Handling."
+  },
+  {
+    "id": "lesson-5-question-1",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 1,
+    "prompt": "Which term describes circumstances surrounding a statement or post?",
+    "options": [
+      "Harassment",
+      "A backup",
+      "Context",
+      "A software bug"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Context. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-2",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 2,
+    "prompt": "Which term describes a way to request review of a moderation decision?",
+    "options": [
+      "Accidental error only",
+      "No rules",
+      "Content moderation",
+      "Appeal process"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Appeal process. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-3",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 3,
+    "prompt": "Right to communicate ideas and information subject to applicable limits is:",
+    "options": [
+      "Harassment",
+      "Freedom of expression",
+      "Incitement",
+      "Source credibility"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Freedom of expression. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-4",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 4,
+    "prompt": "Which term describes checking a claim against reliable evidence?",
+    "options": [
+      "Verification",
+      "Cyberbullying",
+      "Appeal process",
+      "Proportionality"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Verification. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-5",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 5,
+    "prompt": "Misinformation is false information shared:",
+    "options": [
+      "Without necessarily intending deception",
+      "By law",
+      "Only to deceive",
+      "As verified facts"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Without necessarily intending deception. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-6",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 6,
+    "prompt": "A proportionate response:",
+    "options": [
+      "Ignores threats",
+      "Addresses harm without unnecessary restriction",
+      "Removes all criticism",
+      "Publishes private data"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Addresses harm without unnecessary restriction. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-7",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 7,
+    "prompt": "False information deliberately shared to deceive is:",
+    "options": [
+      "Addresses harm without unnecessary restriction",
+      "Forward immediately",
+      "Disinformation",
+      "An update"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Disinformation. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-8",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 8,
+    "prompt": "Which term describes responsible participation in online communities?",
+    "options": [
+      "Disinformation",
+      "Misinformation",
+      "Digital citizenship",
+      "Defamation"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Digital citizenship. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-9",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 9,
+    "prompt": "Anonymity can:",
+    "options": [
+      "Protect vulnerable speakers",
+      "Guarantee truth",
+      "Prevent every harm",
+      "Remove all responsibility"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Protect vulnerable speakers. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-10",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 10,
+    "prompt": "Which term describes trustworthiness of an information source?",
+    "options": [
+      "Anonymity",
+      "Content moderation",
+      "Source credibility",
+      "Harassment"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Source credibility. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-11",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 11,
+    "prompt": "Which term describes damage or risk caused through digital communication?",
+    "options": [
+      "Online harm",
+      "Context",
+      "Incitement",
+      "Verification"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Online harm. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-12",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 12,
+    "prompt": "Which term describes restricting or suppressing expression?",
+    "options": [
+      "Censorship",
+      "Opinion",
+      "Freedom of expression",
+      "Factual claim"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Censorship. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-13",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 13,
+    "prompt": "An opinion is:",
+    "options": [
+      "Always a provable fact",
+      "A legal statute",
+      "A viewpoint",
+      "A password"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is A viewpoint. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-14",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 14,
+    "prompt": "Before sharing alarming news, users should:",
+    "options": [
+      "Remove context",
+      "Forward immediately",
+      "Add rumours",
+      "Verify it using reliable sources"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Verify it using reliable sources. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-15",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 15,
+    "prompt": "Disinformation involves:",
+    "options": [
+      "A software bug",
+      "Intent to deceive",
+      "Accidental error only",
+      "A licence"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Intent to deceive. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-16",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 16,
+    "prompt": "A viewpoint or judgement is:",
+    "options": [
+      "Opinion",
+      "Removes all criticism",
+      "Verification",
+      "A legal statute"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Opinion. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-17",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 17,
+    "prompt": "Which term describes encouraging others to commit harmful or unlawful acts?",
+    "options": [
+      "Censorship",
+      "Incitement",
+      "Context",
+      "Verification"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Incitement. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-18",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 18,
+    "prompt": "A false statement that harms a person's reputation is:",
+    "options": [
+      "A password",
+      "As verified facts",
+      "Add rumours",
+      "Defamation"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Defamation. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-19",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 19,
+    "prompt": "Which term describes circumstances surrounding a statement or post?",
+    "options": [
+      "Content moderation",
+      "Context",
+      "Anonymity",
+      "Harassment"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Context. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-20",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 20,
+    "prompt": "Which term describes a way to request review of a moderation decision?",
+    "options": [
+      "Disinformation",
+      "Appeal process",
+      "Misinformation",
+      "Defamation"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Appeal process. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-21",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 21,
+    "prompt": "A statement that can be checked against evidence is:",
+    "options": [
+      "Popularity proves truth",
+      "Factual claim",
+      "A backup",
+      "An update"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Factual claim. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-23",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 23,
+    "prompt": "Checking a claim against reliable evidence is:",
+    "options": [
+      "Verification",
+      "Rules do not matter",
+      "No rules",
+      "Ignores threats"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Verification. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-24",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 24,
+    "prompt": "An appeal process allows:",
+    "options": [
+      "Automatic deletion",
+      "Unlimited access",
+      "Review of a moderation decision",
+      "No rules"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Review of a moderation decision. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-25",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 25,
+    "prompt": "Which term describes a response no more restrictive than needed?",
+    "options": [
+      "Freedom of expression",
+      "Factual claim",
+      "Proportionality",
+      "Opinion"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Proportionality. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-26",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 26,
+    "prompt": "A response no more restrictive than needed is:",
+    "options": [
+      "An update",
+      "Ignores threats",
+      "Online harm",
+      "Proportionality"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Proportionality. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-27",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 27,
+    "prompt": "Which term describes an update addressing previously shared inaccurate information?",
+    "options": [
+      "Proportionality",
+      "Correction",
+      "Cyberbullying",
+      "Appeal process"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Correction. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-5-question-28",
+    "lesson": 5,
+    "lessonTitle": "Freedom of Expression in the Digital Age",
+    "number": 28,
+    "prompt": "Context matters because:",
+    "options": [
+      "Rules do not matter",
+      "Meaning and likely harm depend on circumstances",
+      "Popularity proves truth",
+      "Every post is identical"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Meaning and likely harm depend on circumstances. Review this concept in Notes 5: Freedom of Expression in the Digital Age."
+  },
+  {
+    "id": "lesson-6-question-1",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 1,
+    "prompt": "CC SA requires:",
+    "options": [
+      "Same or compatible licence for adaptations",
+      "No credit",
+      "Commercial use only",
+      "No sharing"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Same or compatible licence for adaptations. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-2",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 2,
+    "prompt": "Which term describes unauthorised use violating an intellectual-property right?",
+    "options": [
+      "Attribution",
+      "Licence",
+      "Creative Commons",
+      "Infringement"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Infringement. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-3",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 3,
+    "prompt": "Permission to use a work under stated conditions is:",
+    "options": [
+      "Intellectual property",
+      "Adaptation",
+      "Reading",
+      "Licence"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Licence. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-4",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 4,
+    "prompt": "CC BY requires:",
+    "options": [
+      "No derivatives",
+      "Same licence",
+      "Attribution",
+      "No commercial use"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Attribution. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-5",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 5,
+    "prompt": "Protection for original expression such as writing, music, images and software is:",
+    "options": [
+      "Study",
+      "Copyright",
+      "No credit",
+      "Never reusable"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Copyright. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-6",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 6,
+    "prompt": "Which term describes a modified or transformed version of an existing work?",
+    "options": [
+      "NC",
+      "ND",
+      "BY",
+      "Adaptation"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Adaptation. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-7",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 7,
+    "prompt": "Legal right that may protect a qualifying invention is:",
+    "options": [
+      "Patent",
+      "Licence",
+      "No commercial use",
+      "Distribution of adaptations"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Patent. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-8",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 8,
+    "prompt": "Creations and identifiers protected by law is:",
+    "options": [
+      "Intellectual property",
+      "Patent",
+      "A social profile",
+      "Trade secret"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Intellectual property. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-9",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 9,
+    "prompt": "Which term describes a licensing approach preserving specified freedoms in redistributed versions?",
+    "options": [
+      "Copyleft",
+      "SA",
+      "CC0",
+      "GNU GPL"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Copyleft. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-10",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 10,
+    "prompt": "Which term describes a well-known software copyleft licence?",
+    "options": [
+      "GNU GPL",
+      "Intellectual property",
+      "Copyright",
+      "Patent"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Patent. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-11",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 11,
+    "prompt": "CC ND restricts:",
+    "options": [
+      "All copying",
+      "Reading",
+      "Distribution of adaptations",
+      "Attribution"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is All copying. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-12",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 12,
+    "prompt": "Which term describes whether different licences can legally be used together?",
+    "options": [
+      "SA",
+      "CC0",
+      "Copyleft",
+      "Licence compatibility"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is CC0. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-13",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 13,
+    "prompt": "CC NC restricts:",
+    "options": [
+      "Credit",
+      "Commercial use",
+      "All access",
+      "Study"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is All access. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-14",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 14,
+    "prompt": "CC0 is:",
+    "options": [
+      "A patent",
+      "A trademark",
+      "A public-domain dedication tool",
+      "A privacy law"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is A trademark. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-15",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 15,
+    "prompt": "A patent may protect:",
+    "options": [
+      "A qualifying invention",
+      "An opinion",
+      "A private message",
+      "A social profile"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is An opinion. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-16",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 16,
+    "prompt": "Family of standard licences for sharing creative works is:",
+    "options": [
+      "GNU GPL",
+      "A private message",
+      "Adaptation",
+      "Creative Commons"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Creative Commons. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-17",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 17,
+    "prompt": "GNU GPL is:",
+    "options": [
+      "A data register",
+      "A regulator",
+      "A copyleft software licence",
+      "A patent"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is A copyleft software licence. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-18",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 18,
+    "prompt": "Which term describes a condition restricting distribution of adaptations?",
+    "options": [
+      "ND",
+      "Trademark",
+      "Trade secret",
+      "Public domain"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Public domain. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-19",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 19,
+    "prompt": "Condition requiring adaptations to use the same or compatible licence is:",
+    "options": [
+      "Not restricted by copyright in the relevant jurisdiction",
+      "Licence compatibility",
+      "No credit",
+      "SA"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Licence compatibility. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-20",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 20,
+    "prompt": "Public domain means:",
+    "options": [
+      "Owned by every user",
+      "Never reusable",
+      "Always secret",
+      "Not restricted by copyright in the relevant jurisdiction"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Not restricted by copyright in the relevant jurisdiction. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-21",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 21,
+    "prompt": "Which term describes a condition requiring adaptations to use the same or compatible licence?",
+    "options": [
+      "SA",
+      "Licence",
+      "Attribution",
+      "Creative Commons"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Licence. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-22",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 22,
+    "prompt": "A trademark identifies:",
+    "options": [
+      "A password",
+      "The source of goods or services",
+      "A data subject",
+      "A security patch"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is A data subject. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-23",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 23,
+    "prompt": "Which term describes a tool for dedicating a work to the public domain as far as legally possible?",
+    "options": [
+      "ND",
+      "CC0",
+      "NC",
+      "BY"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is CC0. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-24",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 24,
+    "prompt": "Which term describes presenting another person's work or ideas as one's own?",
+    "options": [
+      "Public domain",
+      "Plagiarism",
+      "Trade secret",
+      "Trademark"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Public domain. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-25",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 25,
+    "prompt": "Copyright protects:",
+    "options": [
+      "All hardware",
+      "Every idea",
+      "All facts",
+      "Original expression"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is All facts. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-26",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 26,
+    "prompt": "Valuable business information protected through confidentiality is:",
+    "options": [
+      "A privacy law",
+      "Attribution",
+      "Trade secret",
+      "A qualifying invention"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Trade secret. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-27",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 27,
+    "prompt": "A condition requiring attribution is:",
+    "options": [
+      "Infringement",
+      "GNU GPL",
+      "Always secret",
+      "BY"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is BY. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-28",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 28,
+    "prompt": "Which term describes a licensing approach preserving specified freedoms in redistributed versions?",
+    "options": [
+      "An opinion",
+      "Copyleft",
+      "Original expression",
+      "A privacy law"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Copyleft. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-29",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 29,
+    "prompt": "A sign identifying the source of goods or services is:",
+    "options": [
+      "Intellectual property",
+      "Attribution",
+      "Trade secret",
+      "Trademark"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Trademark. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-30",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 30,
+    "prompt": "Works not restricted by copyright in the relevant jurisdiction are:",
+    "options": [
+      "A copyleft software licence",
+      "No derivatives",
+      "Public domain",
+      "Same licence"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Public domain. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-6-question-31",
+    "lesson": 6,
+    "lessonTitle": "Intellectual Property Rights in Computing",
+    "number": 31,
+    "prompt": "Which term describes a condition restricting commercial use?",
+    "options": [
+      "Patent",
+      "NC",
+      "Intellectual property",
+      "Copyright"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is NC. Review this concept in Notes 6: Intellectual Property Rights in Computing."
+  },
+  {
+    "id": "lesson-7-question-1",
+    "lesson": 7,
+    "lessonTitle": "Ethical Practices in Software Development",
+    "number": 1,
+    "prompt": "Activities supporting product quality is the definition of:",
+    "options": [
+      "Quality assurance",
+      "Secure defaults",
+      "Updates, fixes and monitoring",
+      "Transparency"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Quality assurance. Review this concept in Notes 7: Ethical Practices in Software Development."
+  },
+  {
+    "id": "lesson-7-question-2",
+    "lesson": 7,
+    "lessonTitle": "Ethical Practices in Software Development",
+    "number": 2,
+    "prompt": "Building privacy into early design decisions is the definition of:",
+    "options": [
+      "Only one path",
+      "Screen brightness",
+      "Privacy by design",
+      "User testing"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Privacy by design. Review this concept in Notes 7: Ethical Practices in Software Development."
+  },
+  {
+    "id": "lesson-7-question-4",
+    "lesson": 7,
+    "lessonTitle": "Ethical Practices in Software Development",
+    "number": 4,
+    "prompt": "Which term describes controlled review and release of system changes?",
+    "options": [
+      "Human oversight",
+      "Change management",
+      "Security by design",
+      "Algorithmic bias"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Change management. Review this concept in Notes 7: Ethical Practices in Software Development."
+  },
+  {
+    "id": "lesson-7-question-5",
+    "lesson": 7,
+    "lessonTitle": "Ethical Practices in Software Development",
+    "number": 5,
+    "prompt": "Which term describes meaningful human review of important automated decisions?",
+    "options": [
+      "Human oversight",
+      "Quality assurance",
+      "Implementation",
+      "Testing"
+    ],
+    "answerIndex": 0,
+    "explanation": "The correct answer is Human oversight. Review this concept in Notes 7: Ethical Practices in Software Development."
+  },
+  {
+    "id": "lesson-7-question-6",
+    "lesson": 7,
+    "lessonTitle": "Ethical Practices in Software Development",
+    "number": 6,
+    "prompt": "Initial settings providing sensible protection is the definition of:",
+    "options": [
+      "Defect",
+      "Only marketing",
+      "No accessibility",
+      "Secure defaults"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Secure defaults. Review this concept in Notes 7: Ethical Practices in Software Development."
+  },
+  {
+    "id": "lesson-7-question-7",
+    "lesson": 7,
+    "lessonTitle": "Ethical Practices in Software Development",
+    "number": 7,
+    "prompt": "Building safeguards into system architecture is the definition of:",
+    "options": [
+      "Screen brightness",
+      "Consequential automated decisions",
+      "Software design",
+      "Security by design"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Security by design. Review this concept in Notes 7: Ethical Practices in Software Development."
+  },
+  {
+    "id": "lesson-7-question-8",
+    "lesson": 7,
+    "lessonTitle": "Ethical Practices in Software Development",
+    "number": 8,
+    "prompt": "Privacy by design means:",
+    "options": [
+      "Wait for complaints",
+      "Consider privacy early",
+      "Hide notices",
+      "Collect everything"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Consider privacy early. Review this concept in Notes 7: Ethical Practices in Software Development."
+  },
+  {
+    "id": "lesson-8-question-1",
+    "lesson": 8,
+    "lessonTitle": "The Social and Economic Impact of IT",
+    "number": 1,
+    "prompt": "Which term describes helping people access and benefit from digital services?",
+    "options": [
+      "Connectivity",
+      "Assistive technology",
+      "Digital inclusion",
+      "Digital health"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Digital inclusion. Review this concept in Notes 8: The Social and Economic Impact of IT."
+  },
+  {
+    "id": "lesson-8-question-2",
+    "lesson": 8,
+    "lessonTitle": "The Social and Economic Impact of IT",
+    "number": 2,
+    "prompt": "Which term describes tools helping people perform tasks or access services?",
+    "options": [
+      "Productivity",
+      "Digital divide",
+      "Assistive technology",
+      "Automation"
+    ],
+    "answerIndex": 2,
+    "explanation": "The correct answer is Assistive technology. Review this concept in Notes 8: The Social and Economic Impact of IT."
+  },
+  {
+    "id": "lesson-9-question-1",
+    "lesson": 9,
+    "lessonTitle": "Digital Footprints and Social Networking",
+    "number": 1,
+    "prompt": "A deceptive scheme to obtain money, information or access is:",
+    "options": [
+      "Privacy settings",
+      "Verified before credentials are entered",
+      "Respectful language",
+      "Scam"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Scam. Review this concept in Notes 9: Digital Footprints and Social Networking."
+  },
+  {
+    "id": "lesson-9-question-2",
+    "lesson": 9,
+    "lessonTitle": "Digital Footprints and Social Networking",
+    "number": 2,
+    "prompt": "Which term describes the possibility that content harms trust or public perception?",
+    "options": [
+      "Audience control",
+      "Reputation risk",
+      "Account security",
+      "Misinformation"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Reputation risk. Review this concept in Notes 9: Digital Footprints and Social Networking."
+  },
+  {
+    "id": "lesson-9-question-3",
+    "lesson": 9,
+    "lessonTitle": "Digital Footprints and Social Networking",
+    "number": 3,
+    "prompt": "Possibility that content harms trust or public perception is:",
+    "options": [
+      "Internet speed",
+      "Copyright expiry",
+      "Reporting tool",
+      "Reputation risk"
+    ],
+    "answerIndex": 3,
+    "explanation": "The correct answer is Reputation risk. Review this concept in Notes 9: Digital Footprints and Social Networking."
+  },
+  {
+    "id": "lesson-9-question-4",
+    "lesson": 9,
+    "lessonTitle": "Digital Footprints and Social Networking",
+    "number": 4,
+    "prompt": "A private group:",
+    "options": [
+      "Removes all risks",
+      "Does not guarantee confidentiality",
+      "Makes all posts protected",
+      "Prevents screenshots"
+    ],
+    "answerIndex": 1,
+    "explanation": "The correct answer is Does not guarantee confidentiality. Review this concept in Notes 9: Digital Footprints and Social Networking."
+  }
+]
